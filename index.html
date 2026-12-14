@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Electra FM · לינקדאין 2027 · LeadBound</title>
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="האסטרטגיה ללינקדאין של Electra FM: מה כל פרופיל של ההנהלה יכול להביא, שלוש חבילות לבחירה, והאפליקציה שבה רואים הכול.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Electra FM · לינקדאין 2027">
+<meta property="og:description" content="מה כל פרופיל של ההנהלה יכול להביא, שלוש חבילות לבחירה, והאפליקציה שבה רואים הכול.">
+<meta property="og:image" content="https://electra.the-leadbound.com/assets/og.png">
+<meta property="og:url" content="https://electra.the-leadbound.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Hebrew:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0b111b;--card:#121c2c;--card2:#172338;--line:#233048;--line2:#2f3d5a;
+  --ink:#f2f5f9;--ink2:#d5dce7;--mute:#8f9cb1;--cy:#22d3ee;--cy2:#12b7d4;--cyd:#0e7490;--soft:#0c2836;
+  --ok:#34d399;--amber:#fbbf24;--rose:#fb7185;--vio:#a78bfa;
+  --p1:#22d3ee;--p2:#a78bfa;--p3:#fbbf24;--p4:#34d399;
+  --nav:56px;
+}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans Hebrew","Arial Hebrew",system-ui,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+button:focus-visible,a:focus-visible{outline:2px solid var(--cy);outline-offset:3px;border-radius:6px}
+a{color:var(--cy)}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.num{font-variant-numeric:tabular-nums}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+
+/* ---------- deck frame ---------- */
+.deck{position:fixed;inset:0 0 var(--nav) 0;display:grid;place-items:center;background:#070b12}
+.stage{position:relative;width:min(100vw,calc((100dvh - var(--nav)) * 16 / 9));aspect-ratio:16/9;container-type:inline-size;overflow:hidden;
+  background:radial-gradient(70% 50% at 50% -10%,#0f3242 0%,rgba(15,50,66,0) 72%),linear-gradient(180deg,#0d1522 0%,#0b111b 60%)}
+.slide{position:absolute;inset:0;font-size:1.22cqw;padding:3.3em 4.3em 3em;display:flex;flex-direction:column;
+  opacity:0;visibility:hidden;transform:translateY(.5em);transition:opacity .4s ease,transform .4s ease,visibility 0s linear .4s}
+.slide.roomy{font-size:1.36cqw}
+.slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .4s ease,transform .4s ease}
+@media (prefers-reduced-motion:reduce){.slide,.slide.on{transition:none;transform:none}}
+.brand{position:absolute;top:2.2em;left:4.3em;height:1.45em;width:auto;opacity:.95}
+.sfoot{position:absolute;bottom:1.25em;right:4.3em;left:4.3em;display:flex;justify-content:space-between;align-items:center;font-size:.72em;color:#66738a;border-top:1px solid #1b2639;padding-top:.75em}
+.sfoot .mono{letter-spacing:.06em}
+
+/* ---------- type ---------- */
+.kick{color:var(--cy);font-size:.9em;font-weight:500;letter-spacing:.01em;display:flex;align-items:center;gap:.6em}
+.kick::before{content:"";width:1.7em;height:2px;background:var(--cy);border-radius:2px}
+h1,h2,h3,h4{margin:0;font-weight:700;line-height:1.12}
+h1{font-size:3.5em;letter-spacing:-.01em;text-wrap:balance}
+h2{font-size:2.3em;margin:.28em 0 .32em;text-wrap:balance}
+h3{font-size:1.12em;margin-bottom:.35em}
+p{margin:0 0 .5em;line-height:1.5}
+.lead{font-size:1.1em;color:var(--ink2);max-width:52em;line-height:1.5}
+.mute{color:var(--mute)}
+.small{font-size:.8em;color:var(--mute);line-height:1.45}
+.cy{color:var(--cy)}
+.body{flex:1;display:flex;flex-direction:column;justify-content:center;min-height:0;padding-block:.6em 1.6em}
+.head{max-width:62em}
+
+/* ---------- blocks ---------- */
+.card{background:linear-gradient(180deg,var(--card2),var(--card));border:1px solid var(--line);border-radius:.85em;padding:1.05em 1.2em}
+.card p{font-size:.92em;color:var(--ink2);margin:0}
+.card .lab{font-size:.74em;color:var(--cy);font-weight:600;letter-spacing:.02em;margin-bottom:.35em;display:block}
+.g2,.g3,.g4,.g5{display:grid;gap:1em}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.g5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.strip{margin-top:1.1em;background:var(--soft);border:1px solid #145368;border-inline-start:3px solid var(--cy);border-radius:.7em;padding:.8em 1.1em;font-size:.95em;color:#dff7fd}
+.tag{display:inline-block;font-size:.7em;font-weight:600;border-radius:99px;padding:.12em .7em;border:1px solid var(--cyd);color:var(--cy);white-space:nowrap}
+.tag.add{border-color:#6b5b2a;color:var(--amber)}
+.ico{width:2.1em;height:2.1em;border-radius:.6em;background:#0f2f3e;border:1px solid #174c60;display:grid;place-items:center;color:var(--cy);margin-bottom:.7em}
+.ico svg{width:1.15em;height:1.15em}
+
+/* cover */
+.cover .body{justify-content:center}
+.cover h1{max-width:13em;margin:.35em 0 .3em}
+.cover .lead{font-size:1.25em;max-width:40em}
+.cover-figs{display:flex;gap:0;margin-top:2.2em;border-top:1px solid var(--line);max-width:58em}
+.cover-figs div{flex:1;padding:1em 0 0 1.4em}
+.cover-figs b{display:block;font-size:1.9em;color:var(--cy);font-weight:600;line-height:1.1}
+.cover-figs span{font-size:.88em;color:var(--mute)}
+.hint{margin-top:2.2em;font-size:.78em;color:#6f7d93;display:flex;gap:.5em;align-items:center}
+.hint kbd{font-family:"IBM Plex Mono",monospace;font-size:.95em;border:1px solid var(--line2);border-bottom-width:2px;border-radius:.35em;padding:0 .4em;color:var(--ink2)}
+.cover-glow{position:absolute;inset:auto -10% -40% auto;width:60%;aspect-ratio:1;background:radial-gradient(circle,#0e3a4a55 0%,transparent 65%);pointer-events:none}
+.rings{position:absolute;left:5em;top:50%;transform:translateY(-46%);width:25em;height:25em;pointer-events:none;opacity:.6}
+
+/* three steps */
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em;margin-top:1.2em;position:relative}
+.steps3 .card{padding-top:1.3em}
+.steps3 .n{font-family:"IBM Plex Mono",monospace;color:var(--cy);font-size:.85em;margin-bottom:.4em;display:block}
+.steps3 .card:nth-child(3){border-color:var(--cyd);background:linear-gradient(180deg,#123a4a,var(--card))}
+.quote{margin-top:1.3em;font-size:1.45em;font-weight:600;line-height:1.3;max-width:30em}
+.quote::before{content:"";display:block;width:2.2em;height:3px;background:var(--cy);margin-bottom:.55em;border-radius:3px}
+
+/* four moves */
+.moves .card{display:flex;flex-direction:column}
+.moves .card h3{display:flex;justify-content:space-between;gap:.6em;align-items:flex-start}
+.moves .n{font-family:"IBM Plex Mono",monospace;color:var(--mute);font-size:.8em}
+.appbar{margin-top:1em;display:flex;align-items:center;gap:1em;background:linear-gradient(90deg,#0f2f3e,#101b2b);border:1px solid #174c60;border-radius:.8em;padding:.85em 1.15em}
+.appbar img{height:1.7em;width:auto}
+.appbar p{margin:0;font-size:.98em;color:#dff7fd}
+
+/* journey */
+.journey{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:2.2em;align-items:center}
+.jsteps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.3em}
+.jstep{display:grid;grid-template-columns:2em 1fr;gap:.75em;align-items:start;width:100%;text-align:start;padding:.42em .6em;border-radius:.6em;border:1px solid transparent;transition:background .2s,border-color .2s}
+.jstep .d,.oitem .d{font-style:normal}
+.jstep .d{width:1.75em;height:1.75em;border-radius:50%;border:1.5px solid var(--line2);display:grid;place-items:center;font-size:.8em;font-family:"IBM Plex Mono",monospace;color:var(--mute);margin-top:.1em}
+.jstep .tx{display:block}
+.jstep b{display:block;font-size:.98em;font-weight:600;color:var(--ink2)}
+.jstep .ds{display:block;font-size:.84em;color:var(--mute);line-height:1.4}
+.jstep[aria-current="step"]{background:#0f2a38;border-color:#16485b}
+.jstep[aria-current="step"] .d{background:var(--cy);border-color:var(--cy);color:#06222c;font-weight:600}
+.jstep[aria-current="step"] b{color:var(--ink)}
+.jstep[aria-current="step"] .ds{color:var(--ink2)}
+.jstep.done .d{border-color:var(--cyd);color:var(--cy)}
+.jctl{display:flex;gap:.6em;margin-top:.7em}
+.btn{display:inline-flex;align-items:center;gap:.45em;border:1px solid var(--line2);border-radius:.55em;padding:.45em .9em;font-size:.85em;color:var(--ink2);background:#101a2a}
+.btn:hover{border-color:var(--cyd);color:var(--ink)}
+.btn.pri{background:var(--cy);border-color:var(--cy);color:#04202a;font-weight:600}
+.btn.pri:hover{background:#5ee3f5;color:#04202a}
+.phone{background:#0e1726;border:1px solid var(--line2);border-radius:1.4em;padding:1.1em;box-shadow:0 1.2em 3em #0008;min-height:24em;display:flex;flex-direction:column}
+.phone .pt{display:flex;justify-content:space-between;font-size:.7em;color:var(--mute);margin-bottom:.9em}
+.scene{display:none;flex:1;flex-direction:column;justify-content:center;gap:.8em;animation:pop .35s ease}
+.scene.on{display:flex}
+@keyframes pop{from{opacity:0;transform:translateY(.4em)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.scene{animation:none}}
+.li-card{background:#16223a;border:1px solid #26365a;border-radius:.8em;padding:.9em 1em;font-size:.86em}
+.li-row{display:flex;gap:.7em;align-items:center}
+.av{width:2.5em;height:2.5em;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.85em;flex:none;color:#04202a;background:var(--cy)}
+.av.p2{background:var(--p2)}.av.p3{background:var(--p3)}.av.p4{background:var(--p4)}
+.av.co{border-radius:.45em;background:#e8eef6;color:#0b111b;font-size:.72em}
+.li-card .t{font-weight:600}
+.li-card .s{color:var(--mute);font-size:.88em}
+.li-btns{display:flex;gap:.5em;margin-top:.8em}
+.li-btns span{flex:1;text-align:center;border-radius:99px;padding:.3em .6em;font-size:.85em;border:1px solid #3a4c70;color:var(--ink2)}
+.li-btns span.y{background:var(--cy);border-color:var(--cy);color:#04202a;font-weight:600}
+.bubble{background:#1b2b47;border:1px solid #2b3f66;border-radius:1em 1em .3em 1em;padding:.85em 1em;font-size:.84em;line-height:1.5;color:var(--ink)}
+.bubble .v{color:var(--cy);font-weight:500}
+.bubble+.bubble{margin-top:.5em}
+.meta{font-size:.72em;color:var(--mute)}
+.wa{background:#0f2a1f;border:1px solid #1d5a3f;border-radius:.8em;padding:.7em .9em;font-size:.82em;display:flex;gap:.6em;align-items:center}
+.wa i{width:1.6em;height:1.6em;border-radius:50%;background:#25d366;display:grid;place-items:center;flex:none;font-style:normal;color:#07210f;font-weight:700;font-size:.8em}
+.skel{height:.55em;border-radius:99px;background:#2a3a58;margin:.35em 0}
+.cap{font-size:.72em;color:#6f7d93;margin-top:.7em;text-align:center}
+
+/* optimization */
+.opt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:2em;align-items:center}
+.prof{position:relative;background:#101a2b;border:1px solid var(--line2);border-radius:1em;overflow:visible;font-size:.84em}
+.prof .cov{height:5.2em;border-radius:1em 1em 0 0;background:linear-gradient(120deg,#0d3a4c,#13283f 55%,#1d2140);position:relative;overflow:hidden}
+.prof .cov::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 2.4em,#ffffff08 2.4em 2.5em),linear-gradient(180deg,transparent 40%,#0006)}
+.prof .pic{position:absolute;top:2.9em;right:1.2em;width:4.6em;height:4.6em;border-radius:50%;background:linear-gradient(135deg,#2a3f5f,#1a2940);border:3px solid #101a2b;display:grid;place-items:center;color:#cfe9f3;font-weight:700;font-size:1.05em}
+.prof .in{padding:2.9em 1.2em 1.1em}
+.prof .nm{font-weight:700;font-size:1.25em}
+.prof .hl{color:var(--ink2);font-size:.98em;margin:.15em 0 .9em;line-height:1.4}
+.prof .sec{border-top:1px solid var(--line);padding-top:.7em;margin-top:.7em}
+.prof .sec h5{margin:0 0 .4em;font-size:.86em;color:var(--mute);font-weight:600}
+.prof .feat{display:grid;grid-template-columns:1fr 1fr;gap:.6em}
+.prof .feat div{border:1px solid var(--line2);border-radius:.6em;padding:.55em .7em;font-size:.86em;background:#14213a;line-height:1.35}
+.prof .exp{display:flex;gap:.6em;align-items:center;font-size:.9em}
+.hs{position:absolute;width:1.75em;height:1.75em;border-radius:50%;background:var(--cy);color:#04202a;font-weight:700;font-size:.9em;display:grid;place-items:center;box-shadow:0 0 0 .3em #22d3ee33;transition:transform .2s,box-shadow .2s;z-index:2}
+.hs:hover,.hs[aria-pressed="true"]{transform:scale(1.18);box-shadow:0 0 0 .45em #22d3ee55}
+.olist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.35em}
+.oitem{display:grid;grid-template-columns:1.9em 1fr;gap:.7em;text-align:start;width:100%;padding:.5em .7em;border-radius:.6em;border:1px solid transparent}
+.oitem .d{width:1.65em;height:1.65em;border-radius:50%;border:1.5px solid var(--cyd);color:var(--cy);display:grid;place-items:center;font-size:.8em;font-weight:700;margin-top:.1em}
+.oitem .tx{display:block}
+.oitem b{display:block;font-size:.96em}
+.oitem .ds{display:block;font-size:.84em;color:var(--mute);line-height:1.42}
+.oitem[aria-pressed="true"]{background:#0f2a38;border-color:#16485b}
+.oitem[aria-pressed="true"] .d{background:var(--cy);color:#04202a}
+.oitem[aria-pressed="true"] .ds{color:var(--ink2)}
+
+/* tabs */
+.tabs{display:flex;gap:.45em;flex-wrap:wrap}
+.tab{border:1px solid var(--line2);border-radius:99px;padding:.42em 1em;font-size:.88em;color:var(--ink2);background:#101a2a;display:inline-flex;gap:.5em;align-items:center}
+.tab:hover{border-color:var(--cyd)}
+.tab[aria-selected="true"]{background:var(--cy);border-color:var(--cy);color:#04202a;font-weight:600}
+.tab .dot{width:.6em;height:.6em;border-radius:50%}
+.tab[aria-selected="true"] .dot{outline:2px solid #04202a55}
+
+/* profiles */
+.pp{margin-top:1em}
+.pp-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.8em}
+.pp-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8em;margin-top:.8em}
+.pp .card.hi{border-color:var(--cyd);background:linear-gradient(180deg,#113242,var(--card))}
+.pp .card.hi .lab{font-size:.8em}
+.pp .card.hi p{font-size:.98em;color:var(--ink)}
+.pp-top{display:flex;justify-content:space-between;align-items:center;gap:1em;margin-bottom:.8em}
+.pp-name{display:flex;align-items:center;gap:.7em}
+.pp-name h3{margin:0;font-size:1.3em}
+.chips{display:flex;gap:.4em;align-items:center;font-size:.85em;color:var(--mute)}
+.chip{border:1px solid var(--line2);border-radius:99px;padding:.1em .7em;font-size:.86em;color:var(--mute)}
+.chip.in{border-color:var(--cyd);color:var(--cy);background:#0c2836}
+.chip.sel{background:var(--cy);border-color:var(--cy);color:#04202a;font-weight:600}
+.out-note{display:none;margin-top:.7em;font-size:.86em;color:var(--amber)}
+.panel.out .out-note{display:block}
+.panel.out .pp-grid,.panel.out .pp-grid2{opacity:.55}
+[role="tabpanel"][hidden]{display:none!important}
+
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1em;align-items:stretch}
+.pkc{position:relative;text-align:start;display:flex;flex-direction:column;gap:.5em;background:linear-gradient(180deg,var(--card2),var(--card));border:1.5px solid var(--line);border-radius:1em;padding:1.2em 1.3em 1.1em;transition:border-color .2s,transform .2s,box-shadow .2s}
+.pkc:hover{border-color:var(--line2);transform:translateY(-.15em)}
+.pkc[aria-pressed="true"]{border-color:var(--cy);box-shadow:0 0 0 .25em #22d3ee1f,0 1em 2.5em #0006;background:linear-gradient(180deg,#123447,var(--card))}
+.pkc .nm{font-size:1.75em;font-weight:700;line-height:1}
+.pkc .who{font-size:.9em;color:var(--cy);font-weight:500}
+.pkc .ds{font-size:.9em;color:var(--ink2);line-height:1.45;flex:1}
+.pkc .pr{border-top:1px solid var(--line);padding-top:.7em;display:flex;align-items:baseline;gap:.5em;flex-wrap:wrap}
+.pkc .pr b{font-size:1.7em;font-weight:600}
+.pkc .pr span{font-size:.8em;color:var(--mute)}
+.pkc .pr2{font-size:.82em;color:var(--mute)}
+.pkc .rec{position:absolute;top:-.8em;left:1.1em;background:var(--cy);color:#04202a;font-size:.72em;font-weight:700;border-radius:99px;padding:.18em .8em}
+.pkc .faces{display:flex;gap:.3em;margin:.2em 0}
+.pkc .faces i{width:1.7em;height:1.7em;border-radius:50%;display:grid;place-items:center;font-style:normal;font-size:.7em;font-weight:700;color:#04202a}
+.pkc .sel{display:none;font-size:.75em;color:var(--cy);font-weight:600}
+.pkc[aria-pressed="true"] .sel{display:inline}
+.incl{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:1em;margin-top:1em}
+.incl ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.35em 1.2em}
+.incl li{font-size:.88em;color:var(--ink2);display:flex;gap:.5em;align-items:baseline}
+.incl li::before{content:"";width:.45em;height:.45em;border-radius:50%;background:var(--cy);flex:none;transform:translateY(-.1em)}
+.incl .add li::before{background:var(--amber)}
+.incl .add ul{grid-template-columns:1fr}
+
+/* price */
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:2em;align-items:start}
+.ctl h4{font-size:.8em;color:var(--mute);font-weight:500;margin:1.1em 0 .5em}
+.ctl h4:first-child{margin-top:0}
+.seg{display:flex;gap:.4em;flex-wrap:wrap}
+.seg button{border:1px solid var(--line2);border-radius:.6em;padding:.5em .95em;font-size:.9em;background:#101a2a;color:var(--ink2);text-align:start}
+.seg button small{display:block;font-size:.78em;color:var(--mute)}
+.seg button[aria-pressed="true"]{background:#0f2f3e;border-color:var(--cy);color:var(--ink)}
+.seg button[aria-pressed="true"] small{color:var(--cy)}
+.tg{display:flex;gap:.8em;align-items:flex-start;width:100%;text-align:start;border:1px solid var(--line2);border-radius:.7em;padding:.7em .9em;background:#101a2a;margin-bottom:.5em}
+.tg .sw{width:2.3em;height:1.3em;border-radius:99px;background:#2a3a58;position:relative;flex:none;margin-top:.15em;transition:background .2s}
+.tg .sw::after{content:"";position:absolute;top:.15em;right:.15em;width:1em;height:1em;border-radius:50%;background:#cfd8e6;transition:right .2s,background .2s}
+.tg[aria-pressed="true"]{border-color:var(--cyd);background:#0f2a38}
+.tg[aria-pressed="true"] .sw{background:var(--cy)}
+.tg[aria-pressed="true"] .sw::after{right:1.15em;background:#04202a}
+.tg b{display:block;font-size:.93em}
+.tg .tx{display:block}
+.tg .ds{display:block;font-size:.8em;color:var(--mute);line-height:1.4}
+.bill{background:linear-gradient(180deg,#132538,#101a2a);border:1px solid var(--line2);border-radius:1em;padding:1.2em 1.3em}
+.bill h4{margin:0 0 .6em;font-size:.86em;color:var(--mute);font-weight:500}
+.bill table{width:100%;border-collapse:collapse;font-size:.9em}
+.bill td{padding:.42em 0;border-bottom:1px dashed #2a3954;color:var(--ink2)}
+.bill td.v{text-align:left;white-space:nowrap}
+.bill tr.disc td{color:var(--ok)}
+.tot{display:flex;justify-content:space-between;align-items:baseline;margin-top:.8em}
+.tot b{font-size:2.5em;font-weight:600;color:var(--ink)}
+.tot span{font-size:.82em;color:var(--mute)}
+.ext{font-size:.76em;color:var(--mute);margin-top:.7em;line-height:1.45}
+.acts{display:flex;gap:.5em;margin-top:.9em;flex-wrap:wrap}
+.acts .note{font-size:.76em;color:var(--mute);width:100%;min-height:1.2em}
+.terms{display:flex;flex-wrap:wrap;gap:.35em 1.4em;margin-top:1.1em;font-size:.76em;color:var(--mute)}
+.terms span::before{content:"· ";color:var(--cyd)}
+
+/* app */
+.appw{display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.5fr);gap:1.6em;align-items:stretch;margin-top:1em}
+.apptxt h3{font-size:1.3em;margin-bottom:.55em}
+.apptxt ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.6em}
+.apptxt li{font-size:.92em;color:var(--ink2);line-height:1.45;display:grid;grid-template-columns:.9em 1fr;gap:.5em}
+.apptxt li::before{content:"";width:.42em;height:.42em;border-radius:50%;background:var(--cy);margin-top:.5em}
+.apptxt .small{margin-top:.9em}
+.win{background:#0e1624;border:1px solid var(--line2);border-radius:.9em;overflow:hidden;display:grid;grid-template-columns:9.6em 1fr;font-size:.7em;box-shadow:0 1.4em 3em #0008;position:relative;min-height:28em}
+.win .side{background:#0b121e;border-inline-end:1px solid var(--line);padding:1em .8em;display:flex;flex-direction:column;gap:.25em}
+.win .side img{height:1.2em;width:auto;align-self:flex-start;margin-bottom:1em}
+.win .side span{padding:.4em .6em;border-radius:.45em;color:var(--mute);font-size:.95em}
+.win .side span.on{background:#13283a;color:var(--ink)}
+.win .main{padding:1.1em 1.2em;display:flex;flex-direction:column;gap:.8em;min-width:0}
+.win .ttl{display:flex;justify-content:space-between;align-items:center}
+.win .ttl b{font-size:1.25em}
+.win .ttl span{color:var(--mute)}
+.ribbon{position:absolute;bottom:.8em;left:.8em;background:#1d2a42;border:1px solid #33466b;color:var(--ink2);font-size:.86em;border-radius:99px;padding:.2em .8em}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:.6em}
+.kpi{background:#132036;border:1px solid var(--line);border-radius:.6em;padding:.6em .75em}
+.kpi span{display:block;color:var(--mute);font-size:.9em}
+.kpi b{display:block;font-size:1.6em;font-weight:600;margin-top:.1em}
+.kpi i{font-style:normal;font-size:.85em;color:var(--ok)}
+.tbl{width:100%;border-collapse:collapse}
+.tbl th{font-weight:500;color:var(--mute);text-align:start;padding:.45em .5em;border-bottom:1px solid var(--line);font-size:.92em}
+.tbl td{padding:.5em .5em;border-bottom:1px solid #1a2539;color:var(--ink2)}
+.tbl td:first-child{color:var(--ink)}
+.tbl .num{text-align:start}
+.pdot{display:inline-block;width:.6em;height:.6em;border-radius:50%;margin-inline-end:.4em}
+.conv{display:flex;flex-direction:column;gap:.35em}
+.conv div{display:grid;grid-template-columns:2.3em 1fr auto;gap:.7em;align-items:center;padding:.55em .6em;border-radius:.55em;background:#111c2f;border:1px solid #1a2741}
+.conv div.unread{border-color:#1f5568;background:#0f2533}
+.conv .av{width:2.2em;height:2.2em;font-size:.8em}
+.conv b{display:block;font-weight:600;font-size:1em}
+.conv small{display:block;color:var(--mute);font-size:.88em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.st{font-size:.82em;border-radius:99px;padding:.1em .6em;border:1px solid;white-space:nowrap}
+.st.i{color:var(--ok);border-color:#1d5a3f;background:#0f2a1f}
+.st.m{color:var(--cy);border-color:#16485b;background:#0c2836}
+.st.l{color:var(--amber);border-color:#5d4a1c;background:#2a2110}
+.st.n{color:var(--mute);border-color:var(--line2)}
+.toast{align-self:flex-end;width:19em;margin-top:.2em}
+.bars{display:flex;flex-direction:column;gap:.45em}
+.bars div{display:grid;grid-template-columns:7.5em 1fr 2.6em;gap:.6em;align-items:center;color:var(--ink2)}
+.bars i{display:block;height:.7em;border-radius:99px;background:linear-gradient(90deg,var(--cyd),var(--cy))}
+.bars em{font-style:normal;color:var(--mute);text-align:left}
+.dec{display:grid;grid-template-columns:repeat(3,1fr);gap:.5em}
+.dec div{border:1px solid var(--line);border-radius:.55em;padding:.5em .6em;background:#111c2f}
+.dec b{display:block;font-size:.92em;margin-bottom:.25em}
+.dec span{display:block;color:var(--mute);font-size:.9em;line-height:1.35}
+.cal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45em;flex:1}
+.cal .day{background:#101b2d;border:1px solid var(--line);border-radius:.55em;padding:.45em;display:flex;flex-direction:column;gap:.4em}
+.cal .day>span{color:var(--mute);font-size:.88em}
+.post{border-radius:.45em;padding:.45em .5em;background:#16243c;border-inline-start:3px solid var(--p1);line-height:1.3;font-size:.92em}
+.post small{display:block;margin-top:.3em}
+.kan{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:.45em;flex:1}
+.kan .col{background:#101b2d;border:1px solid var(--line);border-radius:.55em;padding:.45em;display:flex;flex-direction:column;gap:.4em}
+.kan .col>span{color:var(--mute);font-size:.88em;display:flex;justify-content:space-between}
+.kan .lc{background:#16243c;border:1px solid #22324f;border-radius:.45em;padding:.45em .5em;font-size:.92em;line-height:1.3}
+.kan .lc small{display:block;color:var(--mute);margin-top:.2em}
+.chart svg{width:100%;height:auto;display:block}
+.ins{display:flex;flex-direction:column;gap:.4em}
+.ins div{display:flex;gap:.6em;align-items:center;background:#111c2f;border:1px solid var(--line);border-radius:.55em;padding:.45em .6em}
+.ins b{color:var(--ok);font-size:1.1em}
+
+/* report */
+.rep{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:2em;align-items:center}
+.rows{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.rows div{display:grid;grid-template-columns:10em 1fr;gap:1em;padding:.75em 0;border-bottom:1px solid var(--line);align-items:baseline}
+.rows b{font-size:1.02em}
+.rows span{color:var(--ink2);font-size:.95em}
+.big{font-size:1.65em;font-weight:600;line-height:1.3}
+.big em{font-style:normal;color:var(--cy)}
+
+/* security */
+.sec4 .card h3{font-size:1.02em}
+
+/* who */
+.who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2em;align-items:center}
+.ppl{display:grid;grid-template-columns:1fr 1fr;gap:1em}
+.ppl .card h3{font-size:1.25em;margin-bottom:.15em}
+.ppl .role{color:var(--cy);font-size:.82em;font-weight:600;margin-bottom:.5em;display:block}
+.stats{display:grid;grid-template-columns:1fr 1fr;gap:1em;margin-top:1em}
+.stat b{display:block;font-size:2.2em;color:var(--cy);font-weight:600;line-height:1.1}
+.stat span{font-size:.86em;color:var(--mute)}
+.mail{background:#0f1828;border:1px solid var(--line2);border-radius:.9em;padding:1.1em 1.2em;font-size:.86em}
+.mail .mh{display:flex;justify-content:space-between;color:var(--mute);font-size:.86em;border-bottom:1px solid var(--line);padding-bottom:.6em;margin-bottom:.7em}
+.mail p{margin:0 0 .45em;color:var(--ink2);line-height:1.5}
+.mail mark{background:none;color:var(--cy)}
+
+/* start */
+.tl{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:.6em;margin-top:1.1em}
+.tl div{background:var(--card);border:1px solid var(--line);border-top:3px solid #3a4b6a;border-radius:.7em;padding:.75em .8em}
+.tl div:nth-child(n+5){border-top-color:var(--cy)}
+.tl span{display:block;font-size:.74em;color:var(--cy);font-weight:600;margin-bottom:.25em}
+.tl b{display:block;font-size:.95em;margin-bottom:.3em}
+.tl p{font-size:.8em;color:var(--mute);margin:0;line-height:1.4}
+.need{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:1em;margin-top:1em}
+.need ol{margin:0;padding:0 1.2em 0 0;display:grid;grid-template-columns:1fr 1fr;gap:.3em 1.6em;font-size:.86em;color:var(--ink2)}
+.need ol li::marker{color:var(--cy);font-family:"IBM Plex Mono",monospace}
+.cta{background:linear-gradient(180deg,#123a4a,#0f2433);border:1px solid var(--cyd);border-radius:.9em;padding:1.1em 1.2em;display:flex;flex-direction:column;gap:.55em;justify-content:center}
+.cta b{font-size:1.15em}
+.cta p{font-size:.86em;color:var(--ink2);margin:0}
+
+/* ---------- nav ---------- */
+.nav{position:fixed;inset:auto 0 0 0;height:var(--nav);background:#070b12;border-top:1px solid #172033;z-index:10}
+.nav-in{height:100%;display:flex;align-items:center;gap:14px;padding:0 18px;max-width:1400px;margin:0 auto;font-size:14px}
+.nav a.nb{color:#c9d2df}
+.nav .nb{display:inline-flex;align-items:center;gap:6px;border:1px solid #22304a;border-radius:8px;padding:7px 12px;color:#c9d2df;background:#0d1522}
+.nav .nb:hover{border-color:var(--cyd);color:#fff}
+.nav .nb:disabled{opacity:.35;cursor:default}
+.nav .nb.go{background:var(--cy);border-color:var(--cy);color:#04202a;font-weight:600}
+.prog{flex:1;height:4px;background:#172033;border-radius:4px;overflow:hidden}
+.prog i{display:block;height:100%;width:0;background:var(--cy);border-radius:4px;transition:width .35s ease}
+.count{font-family:"IBM Plex Mono",monospace;color:#7c889c;font-size:13px;min-width:4.5em;text-align:center}
+.ttl-now{color:#9aa6b8;min-width:12em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.menu{border:1px solid var(--line2);border-radius:14px;background:#0e1624;color:var(--ink);padding:20px 22px;width:min(560px,92vw);max-height:80vh}
+.menu::backdrop{background:#000a}
+.menu h4{margin:0 0 12px;font-size:16px}
+.menu ol{margin:0;padding:0;list-style:none;display:grid;gap:4px;counter-reset:m}
+.menu li button{width:100%;text-align:start;padding:8px 10px;border-radius:8px;display:flex;gap:12px;font-size:15px;color:var(--ink2)}
+.menu li button:hover,.menu li button[aria-current="true"]{background:#13283a;color:#fff}
+.menu li button span{font-family:"IBM Plex Mono",monospace;color:var(--cy);min-width:2em}
+.menu .x{float:left;color:var(--mute);font-size:14px}
+.flowbar{display:none}
+
+/* ---------- flow mode (phones, narrow windows) ---------- */
+@media screen and (max-width:860px),screen and (max-aspect-ratio:4/5){
+  body{background:radial-gradient(90% 30% at 50% 0%,#0f3242 0%,rgba(15,50,66,0) 70%),var(--bg)}
+  .deck{position:static;display:block;background:none}
+  .stage{width:auto;aspect-ratio:auto;container-type:normal;overflow:visible;background:none}
+  .slide,.slide.roomy{position:relative;inset:auto;opacity:1;visibility:visible;transform:none;font-size:16px;padding:44px 20px 52px;border-bottom:1px solid var(--line);scroll-margin-top:56px}
+  .brand,.sfoot,.hint,.nav,.rings,.cover-glow{display:none!important}
+  .flowbar{display:flex;position:sticky;top:0;z-index:5;justify-content:space-between;align-items:center;padding:12px 20px;background:#0b111bee;backdrop-filter:blur(6px);border-bottom:1px solid var(--line);font-size:13px;color:var(--mute)}
+  .flowbar img{height:20px;width:auto}
+  h1{font-size:2.3em}
+  h2{font-size:1.65em}
+  .cover h1{max-width:none}
+  .cover-figs{flex-direction:column}
+  .cover-figs div{padding:.8em 0 0}
+  .g2,.g3,.g4,.g5,.steps3,.journey,.opt,.pp-grid,.pp-grid2,.pk,.incl,.price,.appw,.rep,.who,.ppl,.stats,.tl,.need,.dec{grid-template-columns:minmax(0,1fr)}
+  .incl ul,.need ol{grid-template-columns:1fr}
+  .body{padding:0}
+  .phone{min-height:20em}
+  .win{grid-template-columns:1fr;min-height:0}
+  .win .side{display:none}
+  .cal,.kan{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .toast{position:static;width:auto}
+  .kpis{grid-template-columns:repeat(2,1fr)}
+  .tbl{font-size:.92em}
+  .rows div{grid-template-columns:1fr;gap:.2em}
+  .pkc .rec{left:auto;right:1.1em}
+  .hs{display:none}
+  .flowbar a{color:var(--cy);text-decoration:none;font-size:13px}
+}
+
+/* ---------- print / PDF ---------- */
+@page{size:1600px 900px;margin:0}
+@media print{
+  html,body{height:auto;background:#0b111b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .nav,.menu,.hint,.flowbar,.jctl,.acts{display:none!important}
+  .deck{position:static;display:block;inset:auto;background:none}
+  .stage{width:1600px;height:auto;aspect-ratio:auto;overflow:visible;background:none}
+  .slide{position:relative;inset:auto;width:1600px;height:900px;font-size:19.52px;opacity:1!important;visibility:visible!important;transform:none!important;transition:none!important;break-after:page;page-break-after:always;overflow:hidden;
+    background:radial-gradient(70% 50% at 50% -10%,#0f3242 0%,rgba(15,50,66,0) 72%),linear-gradient(180deg,#0d1522 0%,#0b111b 60%)}
+  .slide.roomy{font-size:21.76px}
+  .scene{animation:none}
+  .win,.phone,.pkc,.pkc[aria-pressed="true"]{box-shadow:none!important}
+}
+</style>
+</head>
+<body>
+<div class="flowbar"><img src="assets/logo-white.png" alt="LeadBound"><span>Electra FM · לינקדאין 2027 · <a href="Electra-FM-LinkedIn-2027.pdf" download>PDF</a></span></div>
+
+<main class="deck" id="deck">
+<div class="stage" id="stage">
+
+<!-- 1 · cover -->
+<section class="slide roomy cover" id="s1" data-title="פתיחה" aria-label="פתיחה">
+  <svg class="rings" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke="#22d3ee"><circle cx="100" cy="100" r="96" stroke-opacity=".10"/><circle cx="100" cy="100" r="72" stroke-opacity=".16"/><circle cx="100" cy="100" r="48" stroke-opacity=".24"/><circle cx="100" cy="100" r="24" stroke-opacity=".4"/></g><circle cx="100" cy="100" r="6" fill="#22d3ee"/><g fill="#22d3ee" fill-opacity=".8"><circle cx="100" cy="28" r="3.2"/><circle cx="168" cy="118" r="3.2"/><circle cx="52" cy="152" r="3.2"/><circle cx="35" cy="70" r="2.4"/><circle cx="150" cy="52" r="2.4"/></g></svg>
+  <div class="cover-glow" aria-hidden="true"></div>
+  <div class="body">
+    <div class="kick">הוכן עבור Electra FM · דצמבר 2026</div>
+    <h1>מכרז מנצחים לפני שהוא יוצא</h1>
+    <p class="lead">אסטרטגיה ללינקדאין של ההנהלה ב-Electra FM: מה כל פרופיל יכול להביא, בבקשות חיבור ובתוכן, שלוש חבילות לבחירה, והאפליקציה שבה רואים הכול.</p>
+    <div class="cover-figs">
+      <div><b class="num">1 · 2 · 4</b><span>פרופילים של ההנהלה, לפי החבילה</span></div>
+      <div><b>קהל אחר</b><span>לכל פרופיל, עם סיבה לפנות עכשיו</span></div>
+      <div><b class="num">21 יום</b><span>הקמה וחימום, בלי תשלום עליהם</span></div>
+    </div>
+    <p class="hint">מעבר לשקף הבא: <kbd>רווח</kbd> או <kbd>←</kbd></p>
+  </div>
+</section>
+
+<!-- 2 · starting point -->
+<section class="slide roomy" id="s2" data-title="מה שמענו מכם" aria-label="מה שמענו מכם">
+  <div class="body">
+    <div class="head">
+      <div class="kick">נקודת ההתחלה</div>
+      <h2>מה שמענו מכם</h2>
+      <p class="lead">האסטרטגיה בנויה על שתי השיחות שלנו, ביוני וב-10 בדצמבר.</p>
+    </div>
+    <div class="g4" style="margin-top:1.3em">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg></div><span class="lab">המטרה</span><p>המנכ״ל רוצה שב-2027 לינקדאין יביא קהל ושיחות עם לקוחות: עוד עוקבים, ולידים.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.2 6-5.2s5.4 1.8 6 5.2"/><circle cx="17.5" cy="9" r="2.4"/><path d="M16.5 14.2c2.4.2 4 1.7 4.5 4.3"/></svg></div><span class="lab">ההנהלה</span><p>שמונה מנכ״לים ובכירים שלא פעילים היום בלינקדאין. פרופילים אמיתיים, בשם האמיתי, בלי פרסונות.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></div><span class="lab">עמוד החברה</span><p>עובדת התוכן מנהלת את העמוד, וממשיכה בזה. מהפרופיל של המנכ״ל יוצאות היום כ-250 הזמנות בחודש לעקוב אחריו.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></div><span class="lab">המכרזים</span><p>רוב העבודה מגיעה ממכרזים לשנים. על מכרז שעוד לא יצא שומעים היום רק דרך קשרים אישיים.</p></div>
+    </div>
+    <div class="strip">מתחילים ב-Electra FM. מה שעובד מקבל עוד, ואחר כך חברות הבת, כל אחת עם הקהל שלה.</div>
+  </div>
+</section>
+
+<!-- 3 · the idea -->
+<section class="slide roomy" id="s3" data-title="הרעיון" aria-label="הרעיון">
+  <div class="body">
+    <div class="head">
+      <div class="kick">הרעיון</div>
+      <h2>רשת קודם, ואז תוכן ושיחות</h2>
+      <p class="lead">מכרז ניהול מתקנים הוא חוזה לשנים. מי שבוחר את הספק צריך להכיר את Electra FM הרבה לפני שהמסמכים יוצאים. בלינקדאין, היכרות כזאת מתחילה בין שני אנשים: מנהל שלכם, ומי שמחליט אצלם.</p>
+    </div>
+    <div class="steps3">
+      <div class="card"><span class="n">01</span><h3>לפני המכרז</h3><p>מי שמחליט על ניהול המתקנים בארגון מתחבר למנכ״ל ולמנהלים שלכם, ורואה את הפוסטים שלהם כל שבוע.</p></div>
+      <div class="card"><span class="n">02</span><h3>כשיש סיבה לדבר</h3><p>חוזה שמתקרב לסוף, מעבר משרדים, מבנה חדש. הודעה קצרה מהמנהל פותחת שיחה.</p></div>
+      <div class="card"><span class="n">03</span><h3>כשהמכרז יוצא</h3><p>מי שבוחר כבר מכיר את השם ואת האנשים, ושמע מכם לפני שהמסמכים יצאו.</p></div>
+    </div>
+    <p class="quote">מספיק חוזה אחד כזה כדי להחזיר את ההשקעה של כל השנה.</p>
+    <p class="small" style="max-width:60em">למה רשת קודם: פוסט של מנהל בלי רשת מגיע בעיקר לעובדים ולספקים. הקמפיינים מביאים לכל מנהל את האנשים הנכונים, והתוכן הוא מה שהם רואים אחרי שהתחברו.</p>
+  </div>
+</section>
+
+<!-- 4 · four moves -->
+<section class="slide roomy" id="s4" data-title="ארבעה מהלכים" aria-label="ארבעה מהלכים">
+  <div class="body">
+    <div class="head">
+      <div class="kick">מה עושים</div>
+      <h2>ארבעה מהלכים שעובדים יחד</h2>
+    </div>
+    <div class="g4 moves" style="margin-top:1em">
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c.8-3.6 3.6-5.6 7-5.6s6.2 2 7 5.6"/><path d="M18.5 3.5l1 1.8 2 .3-1.4 1.4.3 2-1.9-1-1.8 1 .3-2-1.4-1.4 2-.3z" stroke-width="1.4"/></svg></div>
+        <h3>אופטימיזציה לפרופיל ולעמוד <span class="tag">בכל חבילה</span></h3>
+        <p>לפני הבקשה הראשונה מסדרים את הפרופיל של כל מנהל ואת עמוד החברה: כותרת, אודות, תמונות ומומלצים. הכול לפי מידע שתעבירו, ובאישור שלכם.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c.6-3.4 3-5.2 6-5.2 1.6 0 3 .5 4 1.4"/><path d="M18 13v6M15 16h6"/></svg></div>
+        <h3>בקשות חיבור מהפרופיל האישי <span class="tag">בכל חבילה</span></h3>
+        <p>כל מנהל מתחבר לקהל שלו, עם סיבה לפנות דווקא עכשיו. מי שאישר מקבל הודעה קצרה בקול של המנהל, ומי שענה מגיע אליכם.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/><path d="M14.5 13.5l1.5 1.5 3-3" stroke-width="1.6"/></svg></div>
+        <h3>הזמנות לעמוד החברה <span class="tag">בכל חבילה</span></h3>
+        <p>כל קשר חדש הוא עוד אדם מהקהל שלכם שאפשר להזמין לעקוב אחרי העמוד. ההזמנות שכבר יוצאות היום מגיעות מעכשיו לאנשים הנכונים.</p></div>
+      <div class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h4"/></svg></div>
+        <h3>תוכן <span class="tag add">תוספת</span></h3>
+        <p>שני פוסטים בשבוע לכל מנהל, מהחומר שלכם. מי שהתחבר נכנס לפרופיל ורואה פוסט מהשבוע שעבר, והשיחה ממשיכה משם.</p></div>
+    </div>
+    <div class="appbar"><img src="assets/icon.png" alt=""><p>והאפליקציה של LeadBound מחברת את הכול: שיחות, נתוני אאוטריץ׳, נתוני פוסטים ודוח חודשי, במקום אחד אצלכם.</p></div>
+  </div>
+</section>
+
+<!-- 5 · journey -->
+<section class="slide" id="s5" data-title="המסלול של אדם אחד" aria-label="המסלול של אדם אחד">
+  <div class="body">
+    <div class="journey">
+      <div>
+        <div class="kick">המסלול של אדם אחד</div>
+        <h2>ככה סמנכ״ל תפעול בארגון גדול פוגש את Electra FM</h2>
+        <p class="small" style="margin-bottom:.8em">דוגמה מהפרופיל של סמנכ״ל התפעול שלכם. אפשר ללחוץ על כל שלב.</p>
+        <ol class="jsteps" id="jsteps">
+          <li><button class="jstep" data-step="0"><i class="d">1</i><span class="tx"><b>צפייה בפרופיל</b><span class="ds">נגיעה ראשונה, בלי לבקש כלום.</span></span></button></li>
+          <li><button class="jstep" data-step="1"><i class="d">2</i><span class="tx"><b>לייק לפוסט</b><span class="ds">עוד נגיעה קטנה, לפני שמבקשים משהו.</span></span></button></li>
+          <li><button class="jstep" data-step="2"><i class="d">3</i><span class="tx"><b>בקשת חיבור</b><span class="ds">בקשה נקייה, בלי טקסט מכירה. מי שמקבל אותה נכנס לפרופיל, ומוצא פרופיל מסודר.</span></span></button></li>
+          <li><button class="jstep" data-step="3"><i class="d">4</i><span class="tx"><b>הודעה אחרי האישור</b><span class="ds">הודעה קצרה בקול של המנהל, עם הסיבה לפנות עכשיו. תזכורת באותה שיחה אחרי 4 ימים.</span></span></button></li>
+          <li><button class="jstep" data-step="4"><i class="d">5</i><span class="tx"><b>הזמנה לעמוד החברה</b><span class="ds">הקשר החדש מקבל הזמנה לעקוב אחרי העמוד של Electra FM.</span></span></button></li>
+          <li><button class="jstep" data-step="5"><i class="d">6</i><span class="tx"><b>פוסטים כל שבוע</b><span class="ds">אם בחרתם תוכן: הפוסטים של המנהל ושל העמוד מופיעים בפיד של הקשר החדש.</span></span></button></li>
+          <li><button class="jstep" data-step="6"><i class="d">7</i><span class="tx"><b>שיחה</b><span class="ds">תשובה מגיעה לתיבה באפליקציה, עם התראה בוואטסאפ, ונכנסת ל-Pipeline. אצלכם עונים באותו יום.</span></span></button></li>
+        </ol>
+        <div class="jctl"><button class="btn pri" id="jplay"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M10 1v10L2 6z" fill="currentColor"/></svg>להריץ את כל המסלול</button><button class="btn" id="jnext">השלב הבא ←</button></div>
+      </div>
+      <div>
+        <div class="phone" aria-live="polite">
+          <div class="pt"><span>מה שרואה מי שמקבל את הפנייה</span><span class="mono">LinkedIn</span></div>
+          <div class="scene" data-scene="0">
+            <div class="li-card"><div class="li-row"><div class="av p2">ת</div><div><div class="t">סמנכ״ל התפעול של Electra FM צפה בפרופיל שלך</div><div class="s">התראה · לפני שעה</div></div></div></div>
+            <div class="skel" style="width:80%"></div><div class="skel" style="width:60%"></div>
+          </div>
+          <div class="scene" data-scene="1">
+            <div class="li-card"><div class="li-row"><div class="av p2">ת</div><div><div class="t">סמנכ״ל התפעול של Electra FM הגיב לפוסט שלך</div><div class="s">👍 · לפני שעתיים</div></div></div></div>
+            <div class="skel" style="width:75%"></div><div class="skel" style="width:55%"></div>
+          </div>
+          <div class="scene" data-scene="2">
+            <div class="li-card"><div class="li-row"><div class="av p2">ת</div><div><div class="t">סמנכ״ל התפעול</div><div class="s">סמנכ״ל תפעול ב-Electra FM · אחזקה, ניקיון ואבטחה לארגונים גדולים</div></div></div>
+              <div class="li-btns"><span class="y">אישור</span><span>התעלמות</span></div></div>
+            <p class="meta">בקשת חיבור, בלי הודעה מצורפת</p>
+          </div>
+          <div class="scene" data-scene="3">
+            <div class="bubble"><span class="v">{שם}</span>, תודה על החיבור :)<br>ראיתי שאתם מגייסים מנהל אחזקה ל<span class="v">{אתר}</span>. לפני שממלאים את המשרה, אולי שווה לבדוק גם אפשרות אחרת: ספק שמחזיק את כל התחום בשבילכם.<br>אפשר לשלוח איך זה עובד אצל ארגונים בגודל שלכם?</div>
+            <p class="meta">הודעה 1, אחרי האישור · סיגנל: גיוס מנהל אחזקה</p>
+          </div>
+          <div class="scene" data-scene="4">
+            <div class="li-card"><div class="li-row"><div class="av co">EF</div><div><div class="t">הוזמנת לעקוב אחרי Electra FM</div><div class="s">ניהול מתקנים · הזמנה מסמנכ״ל התפעול</div></div></div>
+              <div class="li-btns"><span class="y">לעקוב</span><span>לא עכשיו</span></div></div>
+          </div>
+          <div class="scene" data-scene="5">
+            <div class="li-card"><div class="li-row"><div class="av p2">ת</div><div><div class="t">סמנכ״ל התפעול · Electra FM</div><div class="s">פוסט · אתמול</div></div></div>
+              <p style="margin:.7em 0 .5em">אתר אחד שלנו, ומה קורה בו לפני שהעובדים מגיעים בבוקר.</p>
+              <div class="skel" style="width:92%"></div><div class="skel" style="width:70%"></div>
+              <p class="meta" style="margin:.6em 0 0">👍 💡 · תגובות</p></div>
+          </div>
+          <div class="scene" data-scene="6">
+            <div class="wa"><i>✓</i><div><b>תשובה חדשה בלינקדאין</b><br><span class="meta">פרופיל: סמנכ״ל התפעול · קמפיין גיוס מנהל אחזקה</span></div></div>
+            <div class="li-card"><div class="li-row"><div class="av" style="background:#e2e8f0">?</div><div><div class="t">תשובה מסמנכ״ל תפעול בארגון</div><div class="s">התיבה באפליקציה · מתויג ״מעוניין״ · נכנס ל-Pipeline</div></div></div></div>
+          </div>
+          <p class="cap">המחשה. כל נוסח נכתב לכל קמפיין ועובר אישור שלכם לפני שהוא יוצא.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6 · optimization -->
+<section class="slide" id="s6" data-title="אופטימיזציה לפרופיל" aria-label="אופטימיזציה לפרופיל">
+  <div class="body">
+    <div class="opt">
+      <div>
+        <div class="kick">אופטימיזציה</div>
+        <h2>מי שמקבל בקשה נכנס קודם לפרופיל</h2>
+        <p class="lead" style="font-size:1em;margin-bottom:.9em">יש לו כמה שניות להבין מי זה, ולמה לאשר. לכן מתחילים מהפרופיל של כל מנהל בחבילה, ומעמוד החברה. לפי מידע שתעבירו, ושום שינוי לא עולה בלי אישור שלכם.</p>
+        <ul class="olist" id="olist">
+          <li><button class="oitem" data-o="1"><i class="d">1</i><span class="tx"><b>תמונה ותמונת כיסוי</b><span class="ds">תמונה עדכנית, וכיסוי שמראה את מה ש-Electra FM עושה: אתר, צוות, מבנה.</span></span></button></li>
+          <li><button class="oitem" data-o="2"><i class="d">2</i><span class="tx"><b>כותרת</b><span class="ds">שורה אחת: התפקיד, ובמה הוא עוזר לארגונים.</span></span></button></li>
+          <li><button class="oitem" data-o="3"><i class="d">3</i><span class="tx"><b>אודות</b><span class="ds">כמה שורות: מה Electra FM מחזיקה, לאיזה ארגונים, ועל מה המנהל עצמו אחראי.</span></span></button></li>
+          <li><button class="oitem" data-o="4"><i class="d">4</i><span class="tx"><b>מומלצים</b><span class="ds">מה שאפשר לפתוח בלחיצה: סיפור לקוח, מצגת קצרה, מדריך לפני מכרז.</span></span></button></li>
+          <li><button class="oitem" data-o="5"><i class="d">5</i><span class="tx"><b>ניסיון</b><span class="ds">התפקידים מעודכנים, באותה שפה של הכותרת.</span></span></button></li>
+          <li><button class="oitem" data-o="6"><i class="d">6</i><span class="tx"><b>עמוד החברה</b><span class="ds">תיאור, תחומים, תמונת כיסוי וכפתור, באותה שפה של הפרופילים.</span></span></button></li>
+        </ul>
+      </div>
+      <div>
+        <div class="prof" aria-label="דוגמה לפרופיל אחרי אופטימיזציה">
+          <div class="cov"></div>
+          <div class="pic">ד״מ</div>
+          <button class="hs" data-o="1" style="top:1em;left:1em" aria-label="תמונה ותמונת כיסוי">1</button>
+          <div class="in">
+            <div class="nm">דניאל מילו</div>
+            <div class="hl">מנכ״ל Electra FM · אחזקה, ניקיון ואבטחה לארגונים גדולים, למטות ולקמפוסים</div>
+            <button class="hs" data-o="2" style="top:10.2em;left:1em" aria-label="כותרת">2</button>
+            <div class="sec"><h5>אודות</h5><div class="skel" style="width:96%"></div><div class="skel" style="width:88%"></div><div class="skel" style="width:64%"></div></div>
+            <button class="hs" data-o="3" style="top:14.1em;left:1em" aria-label="אודות">3</button>
+            <div class="sec"><h5>מומלצים</h5><div class="feat"><div>מה בודקים לפני מכרז ניהול מתקנים</div><div>90 הימים הראשונים בבניין חדש</div></div></div>
+            <button class="hs" data-o="4" style="top:19.1em;left:1em" aria-label="מומלצים">4</button>
+            <div class="sec"><h5>ניסיון</h5><div class="exp"><span class="av co" style="width:2.2em;height:2.2em">EF</span><div><b>מנכ״ל</b><br><span class="mute">Electra FM</span></div></div></div>
+            <button class="hs" data-o="5" style="top:24.6em;left:1em" aria-label="ניסיון">5</button>
+          </div>
+        </div>
+        <div class="li-card" style="margin-top:.8em;display:flex;gap:.8em;align-items:center;position:relative">
+          <span class="av co">EF</span><div><b>Electra FM</b><div class="s">עמוד החברה · ניהול מתקנים</div></div>
+          <button class="hs" data-o="6" style="top:50%;left:1em;transform:translateY(-50%)" aria-label="עמוד החברה">6</button>
+        </div>
+        <p class="cap">דוגמה להמחשה. הנוסחים נכתבים מהמידע שתעבירו.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 7 · profiles -->
+<section class="slide" id="s7" data-title="מה כל פרופיל מביא" data-expand="tabs" aria-label="מה כל פרופיל מביא">
+  <div class="body">
+    <div class="head">
+      <div class="kick">הפרופילים והקהלים</div>
+      <h2>מה כל פרופיל יכול להביא</h2>
+      <p class="lead" style="font-size:1em">לכל פרופיל קהל משלו, כך ששני מנהלים שלכם לא פונים לאותו אדם. ההמלצה שלנו: לצד המנכ״ל, מנהלים שכבר מוכרים ללקוחות, כי הם גם אלה שימשיכו את השיחות.</p>
+    </div>
+    <div class="pp">
+      <div class="tabs" role="tablist" aria-label="הפרופילים">
+        <button class="tab" role="tab" id="pt1" aria-controls="pp1" aria-selected="true"><i class="dot" style="background:var(--p1)"></i>1 · המנכ״ל</button>
+        <button class="tab" role="tab" id="pt2" aria-controls="pp2" aria-selected="false" tabindex="-1"><i class="dot" style="background:var(--p2)"></i>2 · סמנכ״ל תפעול</button>
+        <button class="tab" role="tab" id="pt3" aria-controls="pp3" aria-selected="false" tabindex="-1"><i class="dot" style="background:var(--p3)"></i>3 · מנהל שתבחרו</button>
+        <button class="tab" role="tab" id="pt4" aria-controls="pp4" aria-selected="false" tabindex="-1"><i class="dot" style="background:var(--p4)"></i>4 · מנהל שתבחרו</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="pp1" aria-labelledby="pt1" data-pk="spot duo front" style="margin-top:.9em">
+        <div class="pp-top"><div class="pp-name"><span class="av">ד״מ</span><h3>דניאל מילו, המנכ״ל</h3></div><div class="chips">בחבילות: <span class="chip" data-c="spot">זרקור</span><span class="chip" data-c="duo">צמד</span><span class="chip" data-c="front">חזית</span></div></div>
+        <div class="pp-grid">
+          <div class="card"><span class="lab">למי פונה</span><p>מנכ״לים וסמנכ״לי כספים בארגונים גדולים עם מטה או קמפוס.</p></div>
+          <div class="card"><span class="lab">למה דווקא מהפרופיל הזה</span><p>מי שחותם על חוזה לשנים רוצה להכיר את מי שעומד מאחוריו. שיחה ממנכ״ל למנכ״ל.</p></div>
+          <div class="card"><span class="lab">הסיגנל</span><p>מכרז ניהול מתקנים שנסגר לפני 4 עד 5 שנים, כלומר חוזה שמתקרב לסוף.</p></div>
+        </div>
+        <div class="pp-grid2">
+          <div class="card hi"><span class="lab">מה מביא באאוטריץ׳</span><p>קשרים חדשים כל שבוע עם מי שחותם על החוזים, ושיחה עם מי שהחוזה שלו מתקרב לסוף, עוד לפני שהמכרז נכתב.</p></div>
+          <div class="card hi"><span class="lab">מה מביא בתוכן</span><p>המבט של המנכ״ל: לאן ניהול המתקנים הולך, ומה ארגון צריך לדרוש מהספק שלו. מי שהתחבר פוגש מנכ״ל עם עמדה, פעמיים בשבוע.</p></div>
+        </div>
+        <p class="out-note"></p>
+      </div>
+
+      <div class="panel" role="tabpanel" id="pp2" aria-labelledby="pt2" data-pk="duo front" style="margin-top:.9em" hidden>
+        <div class="pp-top"><div class="pp-name"><span class="av p2">ת</span><h3>סמנכ״ל התפעול</h3></div><div class="chips">בחבילות: <span class="chip" data-c="spot">זרקור</span><span class="chip" data-c="duo">צמד</span><span class="chip" data-c="front">חזית</span></div></div>
+        <div class="pp-grid">
+          <div class="card"><span class="lab">למי פונה</span><p>סמנכ״לי תפעול ומנהלי אחזקה בארגונים גדולים: הייטק, ביטחון, תעשייה וקמעונאות, כמו מי שכבר עובד איתכם.</p></div>
+          <div class="card"><span class="lab">למה דווקא מהפרופיל הזה</span><p>איש מקצוע מדבר עם אנשי מקצוע, שמרגישים כל תקלה בבניין.</p></div>
+          <div class="card"><span class="lab">הסיגנל</span><p>ארגון שמגייס מנהל אחזקה, או עובר משרדים. שני רגעים שבהם בוחרים מחדש מי מחזיק את הבניין.</p></div>
+        </div>
+        <div class="pp-grid2">
+          <div class="card hi"><span class="lab">מה מביא באאוטריץ׳</span><p>שיחות עם מי שמנהל את הבניין ביום-יום, בדיוק כשהוא מחפש פתרון: לפני שגייס, או לפני שעבר.</p></div>
+          <div class="card hi"><span class="lab">מה מביא בתוכן</span><p>מהשטח: אתר שאתם מנהלים, תקלה שנפתרה בלילה, מה רואים בבניין בשש בבוקר. הוכחה שקשה לזייף.</p></div>
+        </div>
+        <p class="out-note"></p>
+      </div>
+
+      <div class="panel" role="tabpanel" id="pp3" aria-labelledby="pt3" data-pk="front" style="margin-top:.9em" hidden>
+        <div class="pp-top"><div class="pp-name"><span class="av p3">3</span><h3>מנהל שתבחרו · בעלי נכסים</h3></div><div class="chips">בחבילות: <span class="chip" data-c="spot">זרקור</span><span class="chip" data-c="duo">צמד</span><span class="chip" data-c="front">חזית</span></div></div>
+        <div class="pp-grid">
+          <div class="card"><span class="lab">למי פונה</span><p>בעלי נכסים וחברות ניהול נכסים: מגדלי משרדים ומרכזי מסחר שמנוהלים במיקור חוץ. מנהל הנכס ומנהל התפעול.</p></div>
+          <div class="card"><span class="lab">למה דווקא מהפרופיל הזה</span><p>מי שמנהל בניין רוצה לדעת מי יחזיק אותו ביום שאחרי האכלוס.</p></div>
+          <div class="card"><span class="lab">הסיגנל</span><p>מגדל או קמפוס לפני אכלוס. לפני שהדיירים נכנסים נבחרת החברה שתנהל את המבנה, וזה החלון.</p></div>
+        </div>
+        <div class="pp-grid2">
+          <div class="card hi"><span class="lab">מה מביא באאוטריץ׳</span><p>להגיע לבניין חדש לפני שבחרו מי ינהל אותו, ולהיות על השולחן כשההחלטה מתקבלת.</p></div>
+          <div class="card hi"><span class="lab">מה מביא בתוכן</span><p>פרויקטים שנפתחים, ואיך נראים 90 הימים הראשונים אצלכם בבניין חדש.</p></div>
+        </div>
+        <p class="out-note"></p>
+      </div>
+
+      <div class="panel" role="tabpanel" id="pp4" aria-labelledby="pt4" data-pk="front" style="margin-top:.9em" hidden>
+        <div class="pp-top"><div class="pp-name"><span class="av p4">4</span><h3>מנהל שתבחרו · מוסדות ציבוריים</h3></div><div class="chips">בחבילות: <span class="chip" data-c="spot">זרקור</span><span class="chip" data-c="duo">צמד</span><span class="chip" data-c="front">חזית</span></div></div>
+        <div class="pp-grid">
+          <div class="card"><span class="lab">למי פונה</span><p>ארגונים ציבוריים שעובדים במכרזים: בתי חולים, רשויות ומוסדות. מנהלי רכש ולוגיסטיקה.</p></div>
+          <div class="card"><span class="lab">למה דווקא מהפרופיל הזה</span><p>במכרז ציבורי המסמכים קבועים, אבל מי שכותב אותם שמח לשמוע מהשוק לפני.</p></div>
+          <div class="card"><span class="lab">הסיגנל</span><p>חוזה שמתקרב לסוף: מכרז שנסגר לפני 4 עד 5 שנים.</p></div>
+        </div>
+        <div class="pp-grid2">
+          <div class="card hi"><span class="lab">מה מביא באאוטריץ׳</span><p>היכרות עם מי שכותב את המכרז הציבורי הבא, לפני שהוא נכתב.</p></div>
+          <div class="card hi"><span class="lab">מה מביא בתוכן</span><p>מקצוע: מה לבדוק לפני מכרז ניהול מתקנים, ואיך כותבים אותו. תוכן שמנהל רכש שומר לעצמו.</p></div>
+        </div>
+        <p class="out-note"></p>
+      </div>
+    </div>
+    <p class="small" style="margin-top:.9em">בקמפיינים שלנו 20% עד 45% מהאנשים עונים להודעות בלינקדאין. המספר כולל כל מי שענה, גם מי שלא התעניין.</p>
+  </div>
+</section>
+
+<!-- 8 · packages -->
+<section class="slide" id="s8" data-title="שלוש חבילות" aria-label="שלוש חבילות">
+  <div class="body">
+    <div class="head">
+      <div class="kick">החבילות</div>
+      <h2>שלוש חבילות, לפי כמה פרופילים יוצאים לדרך</h2>
+    </div>
+    <div class="pk" style="margin-top:1.1em">
+      <button class="pkc" data-pkg="spot" aria-pressed="false">
+        <span class="nm">זרקור</span>
+        <span class="who">פרופיל אחד · המנכ״ל</span>
+        <span class="faces"><i style="background:var(--p1)">1</i></span>
+        <span class="ds">המנכ״ל מול מנכ״לים וסמנכ״לי כספים בארגונים גדולים. הצעד הראשון, עם הכי מעט זמן מההנהלה.</span>
+        <span class="pr"><b class="num">₪2,500</b><span>לחודש</span></span>
+        <span class="pr2">עם תוכן: <span class="num">₪3,500</span> · <span class="sel">✓ נבחרה</span></span>
+      </button>
+      <button class="pkc" data-pkg="duo" aria-pressed="false">
+        <span class="nm">צמד</span>
+        <span class="who">שני פרופילים · המנכ״ל וסמנכ״ל התפעול</span>
+        <span class="faces"><i style="background:var(--p1)">1</i><i style="background:var(--p2)">2</i></span>
+        <span class="ds">שני קהלים בלי חפיפה: מי שחותם על החוזה, ומי שמרגיש כל תקלה בבניין.</span>
+        <span class="pr"><b class="num">₪4,000</b><span>לחודש</span></span>
+        <span class="pr2">עם תוכן: <span class="num">₪6,000</span> · <span class="sel">✓ נבחרה</span></span>
+      </button>
+      <button class="pkc" data-pkg="front" aria-pressed="true">
+        <span class="rec">ההמלצה שלנו</span>
+        <span class="nm">חזית</span>
+        <span class="who">ארבעה פרופילים · המנכ״ל ושלושה מנהלים</span>
+        <span class="faces"><i style="background:var(--p1)">1</i><i style="background:var(--p2)">2</i><i style="background:var(--p3)">3</i><i style="background:var(--p4)">4</i></span>
+        <span class="ds">ארבעה קהלים: ארגונים גדולים, תפעול, בעלי נכסים ומוסדות ציבוריים. החשיפה הכי רחבה, כולל המכרזים הציבוריים.</span>
+        <span class="pr"><b class="num">₪7,000</b><span>לחודש</span></span>
+        <span class="pr2">עם תוכן: <span class="num">₪11,000</span> · <span class="sel">✓ נבחרה</span></span>
+      </button>
+    </div>
+    <div class="incl">
+      <div class="card"><span class="lab">בכל חבילה</span>
+        <ul><li>אופטימיזציה לפרופילים ולעמוד החברה</li><li>בקשות חיבור והודעות בקול של המנהל</li><li>קהל וסיגנל לכל פרופיל, ורשימות לאישורכם</li><li>הזמנות לעמוד מהקשרים החדשים</li><li>האפליקציה, לכל מי שצריך אצלכם</li><li>דוח חודשי, ושיפור כל חודש</li></ul></div>
+      <div class="card add"><span class="lab" style="color:var(--amber)">תוספות, לפי בחירה</span>
+        <ul><li>תוכן: ₪1,000 לפרופיל, שני פוסטים בשבוע</li><li>עמוד החברה: ₪1,500, שני פוסטים בשבוע לעמוד</li></ul></div>
+    </div>
+    <p class="small" style="margin-top:.7em">כל המחירים לחודש, לפני מע״מ. בלי דמי הקמה. לוחצים על חבילה כדי לבחור אותה, והבחירה עוברת לשקף הבא.</p>
+  </div>
+</section>
+
+<!-- 9 · price -->
+<section class="slide roomy" id="s9" data-title="כמה זה יוצא" aria-label="כמה זה יוצא">
+  <div class="body">
+    <div class="head">
+      <div class="kick">כמה זה יוצא</div>
+      <h2>בוחרים חבילה ותוספות, והמחיר מתעדכן</h2>
+    </div>
+    <div class="price" style="margin-top:.9em">
+      <div class="ctl">
+        <h4>החבילה</h4>
+        <div class="seg" id="pkgSeg">
+          <button data-pkg="spot" aria-pressed="false">זרקור<small>פרופיל אחד</small></button>
+          <button data-pkg="duo" aria-pressed="false">צמד<small>שני פרופילים</small></button>
+          <button data-pkg="front" aria-pressed="true">חזית<small>ארבעה פרופילים</small></button>
+        </div>
+        <h4>תוספות</h4>
+        <button class="tg" id="tgContent" aria-pressed="false"><i class="sw"></i><span class="tx"><b>תוכן לכל הפרופילים בחבילה</b><span class="ds">₪1,000 לפרופיל: שני פוסטים בשבוע מהחומר שלכם, לוח חודשי לאישור, ופרסום מהאפליקציה.</span></span></button>
+        <button class="tg" id="tgPage" aria-pressed="false"><i class="sw"></i><span class="tx"><b>עמוד החברה</b><span class="ds">₪1,500: שני פוסטים בשבוע לעמוד באישור צוות התוכן שלכם, והזמנה אוטומטית לעקוב לכל מי שהגיב.</span></span></button>
+        <h4>התחייבות · הנחה על כל החשבון</h4>
+        <div class="seg" id="commit">
+          <button data-m="0" data-d="0" aria-pressed="true">בלי התחייבות<small>מחיר מלא</small></button>
+          <button data-m="3" data-d="5" aria-pressed="false">3 חודשים<small>5% הנחה</small></button>
+          <button data-m="6" data-d="10" aria-pressed="false">חצי שנה<small>10% הנחה</small></button>
+          <button data-m="12" data-d="15" aria-pressed="false">שנה<small>15% הנחה</small></button>
+        </div>
+      </div>
+      <div class="bill" aria-live="polite">
+        <h4 id="billTitle">חזית · ארבעה פרופילים</h4>
+        <table><tbody id="lines"></tbody></table>
+        <div class="tot"><span>לחודש, לפני מע״מ</span><b class="num ltr" id="total">₪7,000</b></div>
+        <p class="ext" id="ext"></p>
+        <div class="acts">
+          <a class="btn pri" id="mail" href="#">שליחת הבחירה לנעם</a>
+          <button class="btn" id="copy">העתקת הבחירה</button>
+          <span class="note" id="copied"></span>
+        </div>
+      </div>
+    </div>
+    <div class="terms"><span>בלי דמי הקמה</span><span>החיוב החודשי מתחיל 21 יום אחרי התשלום הראשון, כך שההקמה והחימום לא עולים לכם</span><span>אפשר לסיים בכל עת, וההנחה שניתנה עד אז מתווספת לחשבון האחרון</span><span>ההצעה בתוקף עד 31.1.2027</span></div>
+  </div>
+</section>
+
+<!-- 10 · app -->
+<section class="slide roomy" id="s10" data-title="האפליקציה" data-expand="tabs" aria-label="האפליקציה">
+  <div class="body">
+    <div class="head">
+      <div class="kick">האפליקציה של LeadBound</div>
+      <h2>כל מה שקורה בלינקדאין, במקום אחד אצלכם</h2>
+    </div>
+    <div class="tabs" role="tablist" aria-label="מסכים באפליקציה" style="margin-top:.4em">
+      <button class="tab" role="tab" id="at1" aria-controls="ap1" aria-selected="true">שיחות</button>
+      <button class="tab" role="tab" id="at2" aria-controls="ap2" aria-selected="false" tabindex="-1">אאוטריץ׳</button>
+      <button class="tab" role="tab" id="at3" aria-controls="ap3" aria-selected="false" tabindex="-1">פוסטים</button>
+      <button class="tab" role="tab" id="at4" aria-controls="ap4" aria-selected="false" tabindex="-1">התקדמות</button>
+      <button class="tab" role="tab" id="at5" aria-controls="ap5" aria-selected="false" tabindex="-1">לוח תוכן</button>
+      <button class="tab" role="tab" id="at6" aria-controls="ap6" aria-selected="false" tabindex="-1">Pipeline</button>
+    </div>
+
+    <div class="appw" role="tabpanel" id="ap1" aria-labelledby="at1">
+      <div class="apptxt"><h3>תיבה אחת לכל השיחות</h3><ul>
+        <li>כל התשובות מכל הפרופילים מגיעות לתיבה אחת, עם התראה בוואטסאפ או במייל.</li>
+        <li>תבניות תגובה מוכנות, ותיוג לכל שיחה: מעוניין, לדבר בהמשך, פגישה נקבעה.</li>
+        <li>תזכורת לחזור למישהו בתאריך שבוחרים, עם הערה פנימית.</li></ul>
+        <p class="small">לכל משתמש רואים רק מה שהוא צריך: רק שיחות, רק נתונים, או את שניהם.</p></div>
+      <div class="win"><div class="side"><img src="assets/logo-white.png" alt=""><span class="on">שיחות</span><span>קמפיינים</span><span>שיווק · לינקדאין</span><span>Pipeline</span></div>
+        <div class="main"><div class="ttl"><b>שיחות</b><span>Electra FM · כל הפרופילים</span></div>
+          <div class="conv">
+            <div class="unread"><span class="av">1</span><span><b>מנכ״ל · רשת קמעונאות</b><small>ענה להודעה של המנכ״ל · לפני 20 דקות</small></span><span class="st i">מעוניין</span></div>
+            <div class="unread"><span class="av p2">2</span><span><b>סמנכ״ל תפעול · חברת הייטק</b><small>ענה להודעה של סמנכ״ל התפעול · לפני שעה</small></span><span class="st m">פגישה נקבעה</span></div>
+            <div><span class="av p4">4</span><span><b>מנהל רכש · בית חולים</b><small>ענה בתזכורת · אתמול</small></span><span class="st l">לדבר בהמשך</span></div>
+            <div><span class="av p3">3</span><span><b>מנהל נכס · מגדל משרדים</b><small>ענה להודעה · אתמול</small></span><span class="st i">מעוניין</span></div>
+            <div><span class="av p2">2</span><span><b>מנהל אחזקה · קמפוס תעשייה</b><small>ענה להודעה · לפני יומיים</small></span><span class="st n">ענה</span></div>
+          </div><div class="toast wa"><i>✓</i><div><b>תשובה חדשה בלינקדאין</b><br><span class="meta">פרופיל 1 · קמפיין חוזה שמתקרב לסוף</span></div></div></div>
+        <span class="ribbon">להמחשה</span></div>
+    </div>
+
+    <div class="appw" role="tabpanel" id="ap2" aria-labelledby="at2" hidden>
+      <div class="apptxt"><h3>מה קורה בכל קמפיין ובכל פרופיל</h3><ul>
+        <li>בקשות חיבור, כמה אישרו, הודעות שיצאו, כמה ענו, כמה התעניינו וכמה פגישות.</li>
+        <li>אחוז האישור ואחוז התגובה לכל קמפיין, בכל טווח תאריכים.</li>
+        <li>הנוסח שיצא בכל קמפיין, כך שרואים מה עבד.</li></ul></div>
+      <div class="win"><div class="side"><img src="assets/logo-white.png" alt=""><span>שיחות</span><span class="on">קמפיינים</span><span>שיווק · לינקדאין</span><span>Pipeline</span></div>
+        <div class="main"><div class="ttl"><b>קמפיינים · לינקדאין</b><span>30 הימים האחרונים</span></div>
+          <div class="kpis"><div class="kpi"><span>בקשות חיבור</span><b class="num">640</b></div><div class="kpi"><span>אישרו</span><b class="num">251</b><i>39%</i></div><div class="kpi"><span>ענו</span><b class="num">74</b><i>31%</i></div><div class="kpi"><span>התעניינו</span><b class="num">19</b></div><div class="kpi"><span>פגישות</span><b class="num">6</b></div></div>
+          <table class="tbl"><thead><tr><th>פרופיל · קמפיין</th><th>בקשות</th><th>אישרו</th><th>הודעות</th><th>ענו</th><th>פגישות</th></tr></thead><tbody>
+            <tr><td><i class="pdot" style="background:var(--p1)"></i>המנכ״ל · חוזה שמתקרב לסוף</td><td class="num">160</td><td class="num">68</td><td class="num">66</td><td class="num">23</td><td class="num">2</td></tr>
+            <tr><td><i class="pdot" style="background:var(--p2)"></i>סמנכ״ל תפעול · גיוס מנהל אחזקה</td><td class="num">170</td><td class="num">64</td><td class="num">61</td><td class="num">17</td><td class="num">2</td></tr>
+            <tr><td><i class="pdot" style="background:var(--p3)"></i>מנהל 3 · מבנה לפני אכלוס</td><td class="num">150</td><td class="num">57</td><td class="num">55</td><td class="num">16</td><td class="num">1</td></tr>
+            <tr><td><i class="pdot" style="background:var(--p4)"></i>מנהל 4 · מכרז ציבורי</td><td class="num">160</td><td class="num">62</td><td class="num">60</td><td class="num">18</td><td class="num">1</td></tr>
+          </tbody></table></div>
+        <span class="ribbon">להמחשה · המספרים לא תחזית</span></div>
+    </div>
+
+    <div class="appw" role="tabpanel" id="ap3" aria-labelledby="at3" hidden>
+      <div class="apptxt"><h3>מה עבד בתוכן החודש</h3><ul>
+        <li>פוסטים שפורסמו, חשיפות, שיעור מעורבות, עוקבים חדשים וכמה אנשים ראו.</li>
+        <li>לכל פוסט: חשיפות, מעורבות, צפיות בפרופיל ועוקבים שהביא, מול הפוסט האמצעי של החודש.</li>
+        <li>מי ראה אתכם: ותק, תפקיד, תעשייה וגודל חברה. ומה מחליטים לחודש הבא.</li></ul>
+        <p class="small">מספרי הפוסטים נכנסים היום מקובץ הייצוא החודשי של לינקדאין, עד שלינקדאין יאשרו גישה ישירה.</p></div>
+      <div class="win"><div class="side"><img src="assets/logo-white.png" alt=""><span>שיחות</span><span>קמפיינים</span><span class="on">שיווק · לינקדאין</span><span>Pipeline</span></div>
+        <div class="main"><div class="ttl"><b>מה עבד · נובמבר</b><span>כל הפרופילים</span></div>
+          <div class="kpis"><div class="kpi"><span>פוסטים</span><b class="num">32</b></div><div class="kpi"><span>חשיפות</span><b class="num">18,400</b></div><div class="kpi"><span>מעורבות</span><b class="num">3.4%</b></div><div class="kpi"><span>עוקבים חדשים</span><b class="num">212</b></div></div>
+          <div class="g2" style="gap:.8em">
+            <div><b style="font-size:.95em">מי ראה אותנו · תעשייה</b><div class="bars" style="margin-top:.5em"><div><span>נדל״ן ונכסים</span><i style="width:88%"></i><em>24%</em></div><div><span>הייטק</span><i style="width:70%"></i><em>19%</em></div><div><span>תעשייה</span><i style="width:52%"></i><em>14%</em></div><div><span>בריאות</span><i style="width:41%"></i><em>11%</em></div><div><span>ממשלה</span><i style="width:33%"></i><em>9%</em></div></div></div>
+            <div><b style="font-size:.95em">ההחלטות לחודש הבא</b><div class="dec" style="margin-top:.5em"><div><b class="cy">לחזור על זה</b><span>פוסטים מהשטח</span></div><div><b style="color:var(--amber)">לבדוק שוב</b><span>מבט המנכ״ל</span></div><div><b style="color:var(--rose)">לשנות</b><span>אירועים</span></div></div></div>
+          </div></div>
+        <span class="ribbon">להמחשה · המספרים לא תחזית</span></div>
+    </div>
+
+    <div class="appw" role="tabpanel" id="ap4" aria-labelledby="at4" hidden>
+      <div class="apptxt"><h3>חודש מול חודש</h3><ul>
+        <li>עוקבים, חשיפות ומעורבות לכל מנהל ולכולם יחד, חודש אחרי חודש.</li>
+        <li>איך כל פוסט גדל מיום הפרסום.</li>
+        <li>מה השתפר: שיאים וחודשים של עלייה, בשורה אחת.</li></ul></div>
+      <div class="win"><div class="side"><img src="assets/logo-white.png" alt=""><span>שיחות</span><span>קמפיינים</span><span class="on">שיווק · לינקדאין</span><span>Pipeline</span></div>
+        <div class="main"><div class="ttl"><b>התקדמות לאורך זמן</b><span>6 חודשים</span></div>
+          <div class="chart"><svg viewBox="0 0 520 190" role="img" aria-label="גרף עוקבים לדוגמה">
+            <g stroke="#1f2b42" stroke-width="1"><line x1="20" y1="30" x2="510" y2="30"/><line x1="20" y1="80" x2="510" y2="80"/><line x1="20" y1="130" x2="510" y2="130"/><line x1="20" y1="170" x2="510" y2="170"/></g>
+            <polyline fill="none" stroke="#22d3ee" stroke-width="3" stroke-linejoin="round" points="500,160 405,148 310,128 215,104 120,74 25,46"/>
+            <polyline fill="none" stroke="#a78bfa" stroke-width="3" stroke-linejoin="round" points="500,166 405,160 310,146 215,130 120,112 25,90"/>
+            <g fill="#22d3ee"><circle cx="25" cy="46" r="4.5"/></g><g fill="#a78bfa"><circle cx="25" cy="90" r="4.5"/></g>
+            <g fill="#7c889c" font-size="12" font-family="IBM Plex Sans Hebrew" text-anchor="middle"><text x="500" y="186">ינו׳</text><text x="405" y="186">פבר׳</text><text x="310" y="186">מרץ</text><text x="215" y="186">אפר׳</text><text x="120" y="186">מאי</text><text x="25" y="186">יוני</text></g>
+          </svg></div>
+          <div style="display:flex;gap:1.2em;font-size:.95em"><span><i class="pdot" style="background:var(--p1)"></i>עוקבים · המנכ״ל</span><span><i class="pdot" style="background:var(--p2)"></i>עוקבים · סמנכ״ל התפעול</span></div>
+          <div class="ins"><div><b>↑</b>העוקבים של המנכ״ל עלו 5 חודשים ברציפות</div><div><b>↑</b>מאי היה החודש הכי טוב בחשיפות לפוסט</div></div></div>
+        <span class="ribbon">להמחשה · המספרים לא תחזית</span></div>
+    </div>
+
+    <div class="appw" role="tabpanel" id="ap5" aria-labelledby="at5" hidden>
+      <div class="apptxt"><h3>לוח חודשי, ואישור בלחיצה</h3><ul>
+        <li>כל הפוסטים של המנהלים ושל העמוד, בתאריכים ובשעות.</li>
+        <li>כל פוסט מחכה לאישור שלכם: מאשרים, מתקנים או מוחקים.</li>
+        <li>הפוסט עולה בזמן שנקבע, דרך החיבור הרשמי של לינקדאין. האפליקציה לא עושה לייקים, תגובות או שיתופים בשם אף אחד.</li></ul></div>
+      <div class="win"><div class="side"><img src="assets/logo-white.png" alt=""><span>שיחות</span><span>קמפיינים</span><span class="on">שיווק · לינקדאין</span><span>Pipeline</span></div>
+        <div class="main"><div class="ttl"><b>לוח · שבוע 2</b><span>4 פרופילים ועמוד החברה</span></div>
+          <div class="cal">
+            <div class="day"><span>ראשון</span><div class="post">שלושה דברים לבדוק לפני מכרז ניהול מתקנים<small><span class="st i">פורסם</span></small></div></div>
+            <div class="day"><span>שני</span><div class="post" style="border-color:var(--p2)">מנהל אתר שעובד איתנו הרבה שנים<small><span class="st i">פורסם</span></small></div><div class="post" style="border-color:#e8eef6">עמוד החברה · תמונות מהשטח<small><span class="st m">מתוזמן</span></small></div></div>
+            <div class="day"><span>שלישי</span><div class="post" style="border-color:var(--p3)">מה רואים בבניין חדש ביום הראשון<small><span class="st l">מחכה לאישור</span></small></div></div>
+            <div class="day"><span>רביעי</span><div class="post" style="border-color:var(--p4)">איך כותבים מכרז ניהול מתקנים<small><span class="st l">מחכה לאישור</span></small></div></div>
+            <div class="day"><span>חמישי</span><div class="post">לאן ניהול המתקנים הולך ב-2027<small><span class="st m">מתוזמן</span></small></div></div>
+          </div></div>
+        <span class="ribbon">להמחשה</span></div>
+    </div>
+
+    <div class="appw" role="tabpanel" id="ap6" aria-labelledby="at6" hidden>
+      <div class="apptxt"><h3>מהתגובה הראשונה ועד חוזה</h3><ul>
+        <li>כל מי שענה נכנס ל-Pipeline, עם הפרופיל שפנה אליו והקמפיין.</li>
+        <li>רואים איפה כל שיחה עומדת, ומה הצעד הבא.</li>
+        <li>אף ליד לא נשאר במייל של מישהו, וההנהלה רואה הכול בזמן אמת.</li></ul></div>
+      <div class="win"><div class="side"><img src="assets/logo-white.png" alt=""><span>שיחות</span><span>קמפיינים</span><span>שיווק · לינקדאין</span><span class="on">Pipeline</span></div>
+        <div class="main"><div class="ttl"><b>Pipeline</b><span>Electra FM</span></div>
+          <div class="kan">
+            <div class="col"><span>ענו <b>8</b></span><div class="lc">מנהל אחזקה<small>קמפוס תעשייה · פרופיל 2</small></div><div class="lc">מנהלת רכש<small>רשות מקומית · פרופיל 4</small></div></div>
+            <div class="col"><span>מעוניינים <b>5</b></span><div class="lc">מנכ״ל<small>רשת קמעונאות · פרופיל 1</small></div><div class="lc">מנהל נכס<small>מגדל משרדים · פרופיל 3</small></div></div>
+            <div class="col"><span>פגישה <b>3</b></span><div class="lc">סמנכ״ל תפעול<small>חברת הייטק · פרופיל 2</small></div></div>
+            <div class="col"><span>הצעה <b>1</b></span><div class="lc">סמנכ״ל כספים<small>ארגון ביטחוני · פרופיל 1</small></div></div>
+            <div class="col"><span>חוזה <b>0</b></span></div>
+          </div></div>
+        <span class="ribbon">להמחשה · המספרים לא תחזית</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 · monthly report -->
+<section class="slide roomy" id="s11" data-title="מה רואים כל חודש" aria-label="מה רואים כל חודש">
+  <div class="body">
+    <div class="rep">
+      <div>
+        <div class="kick">מה רואים כל חודש</div>
+        <h2>דוח שמראה עם מי דיברו, ומאיזה ארגונים</h2>
+        <div class="rows" style="margin-top:1.1em">
+          <div><b>קשרים חדשים</b><span>לכל מנהל, ומאיזה ארגונים הם</span></div>
+          <div><b>עוקבים</b><span>לכל פרופיל, ולעמוד החברה</span></div>
+          <div><b>שיחות</b><span>כמה נפתחו, ומה יצא מכל אחת</span></div>
+          <div><b>פגישות ועסקאות</b><span>ב-Pipeline, מהתגובה הראשונה ועד חוזה</span></div>
+          <div><b>מה שינינו</b><span>ולמה, ומה הלאה בחודש הבא</span></div>
+        </div>
+      </div>
+      <div>
+        <p class="big">העוקבים הם הדרך,<br>ו<em>השיחות</em> הן המטרה.</p>
+        <p class="lead" style="font-size:1em;margin-top:.8em">הדוח נשלח פעם בחודש, והכול נמצא גם באפליקציה בזמן אמת. ביום 90 יש דוח לכל מנהל, ומחליטים יחד על ההמשך.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 · security -->
+<section class="slide roomy" id="s12" data-title="אבטחת מידע" aria-label="אבטחת מידע">
+  <div class="body">
+    <div class="head">
+      <div class="kick">אבטחת מידע</div>
+      <h2>בלי שום חיבור למערכות של Electra</h2>
+      <p class="lead" style="font-size:1em">לא מייל, לא קבצים, לא CRM ולא שום מערכת אחרת. אנחנו עובדים עם פלטפורמות צד שלישי, והחיבור היחיד הוא לחשבונות הלינקדאין האישיים של המנהלים.</p>
+    </div>
+    <div class="g4 sec4" style="margin-top:1.2em">
+      <div class="card"><span class="lab">פוסטים</span><h3>החיבור הרשמי של לינקדאין</h3><p>המנהל מאשר גישה במסך של לינקדאין עצמו, בלי למסור סיסמה, ואפשר לבטל אותה בכל רגע.</p></div>
+      <div class="card"><span class="lab">קמפיינים</span><h3>HeyReach, בשתי דרכים</h3><p>המנהל מתחבר בעצמו מהדפדפן שלו, בלי סיסמה. או מייל, סיסמה ומפתח אימות דו-שלבי, שלפי HeyReach נשמרים מוצפנים.</p></div>
+      <div class="card"><span class="lab">עמוד החברה</span><h3>הרשאה רשמית</h3><p>הפרסום לעמוד עובר דרך הרשאת אדמין של לינקדאין.</p></div>
+      <div class="card"><span class="lab">מה נשמר אצלנו</span><h3>רק מה שצריך</h3><p>הפוסטים, השיחות עם מי שענה, ורשימות הקהל. בסוף העבודה מנתקים את כל החיבורים.</p></div>
+    </div>
+    <div class="strip">את הטפסים של בדיקת הספקים אנחנו ממלאים, ואפשר להתחיל בהם עוד לפני ההחלטה.</div>
+  </div>
+</section>
+
+<!-- 13 · who -->
+<section class="slide roomy" id="s13" data-title="מי אנחנו" aria-label="מי אנחנו">
+  <div class="body">
+    <div class="who">
+      <div>
+        <div class="kick">מי אנחנו</div>
+        <h2>LeadBound בונה ומריצה את זה</h2>
+        <p class="lead" style="font-size:1em">פניות יזומות במייל ובלינקדאין לחברות B2B: אסטרטגיה, רשימות, נוסחים, קמפיינים ותוכן, ואפליקציה שבה הלקוח רואה הכול.</p>
+        <div class="ppl" style="margin-top:1em">
+          <div class="card"><h3>נעם סול</h3><span class="role">מייסד ו-COO</span><p>אסטרטגיה, קמפיינים ונוסחים. הוא מי שמוביל את העבודה איתכם.</p></div>
+          <div class="card"><h3>ניב אלטמרק</h3><span class="role">מייסד ו-CTO</span><p>האפליקציה, המערכות והאוטומציות. ובדיקת אבטחת המידע יחד עם נעם.</p></div>
+        </div>
+        <div class="stats">
+          <div class="stat"><b class="num ltr">500,000+</b><span>הודעות שיצאו בקמפיינים שלנו</span></div>
+          <div class="stat"><b class="num">20% עד 45%</b><span>עונים להודעות בלינקדאין, כולל מי שלא התעניין</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="mail">
+          <div class="mh"><span>ככה הגענו אליכם</span><span>יוני 2026</span></div>
+          <p>מייל קצר מ-LeadBound הגיע למנכ״ל שלכם, והוא העביר אותו הלאה. ככה התחילה השיחה הזאת.</p>
+          <p>בלינקדאין זה אותו עיקרון: <mark>הודעה קצרה, לאדם אחד, מהפרופיל של המנהל</mark>, עם סיבה לפנות דווקא עכשיו.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 14 · start -->
+<section class="slide roomy" id="s14" data-title="איך מתחילים" aria-label="איך מתחילים">
+  <div class="body">
+    <div class="head">
+      <div class="kick">איך מתחילים</div>
+      <h2>מההחלטה ועד השיחה הראשונה</h2>
+    </div>
+    <div class="tl">
+      <div><span>ינואר</span><b>בוחרים חבילה</b><p>הצגה למנכ״ל, ובחירה: חבילה, תוכן ועמוד.</p></div>
+      <div><span>אחרי האישור</span><b>רישום כספק</b><p>בדיקת אבטחת המידע וחוזה. את הטפסים אנחנו ממלאים.</p></div>
+      <div><span>שבוע 1</span><b>הקמה</b><p>פגישת פתיחה, חיבור הפרופילים, אופטימיזציה, קהלים ונוסחים לאישור.</p></div>
+      <div><span>שבועות 1 עד 3</span><b>חימום</b><p>הפרופילים מתחממים בהדרגה. התקופה הזאת בלי תשלום.</p></div>
+      <div><span>יום 22</span><b>באוויר</b><p>ההודעות יוצאות, והחיוב החודשי מתחיל.</p></div>
+      <div><span>יום 90</span><b>דוח והחלטה</b><p>דוח לכל מנהל, והחלטה יחד על ההמשך.</p></div>
+    </div>
+    <div class="need">
+      <div class="card"><span class="lab">מה צריך מכם כדי להתחיל ביום הראשון</span>
+        <ol><li>השמות של המנהלים בחבילה, והקישורים לפרופילים</li><li>המספרים של היום: עוקבים בעמוד, קשרים ועוקבים של המנכ״ל</li><li>רשימת הלקוחות, המתחרים ומי שלא פונים אליו</li><li>חומרים שיש: מצגות, סיפורי לקוחות, תמונות מאתרים</li><li>מי עונה ללידים אצלכם</li><li>רישיון Sales Navigator, ו-Premium לעמוד אם בוחרים בו</li></ol></div>
+      <div class="cta"><b>בחרתם חבילה?</b><p>שולחים את הבחירה מהשקף של המחיר, ומשם אנחנו מכינים הצעה לחתימה.</p><p class="mute">נעם סול · <a href="mailto:noam@the-leadbound.com" class="ltr">noam@the-leadbound.com</a></p><button class="btn pri" data-goto="9" style="align-self:flex-start">לשקף המחיר</button></div>
+    </div>
+    <p class="small" style="margin-top:.9em">אחרי FM: עוד מנהלים מתוך השמונה, ואחר כך חברות הבת, כל אחת עם הקהל שלה.</p>
+  </div>
+</section>
+
+</div>
+</main>
+
+<nav class="nav" aria-label="ניווט במצגת">
+  <div class="nav-in">
+    <button class="nb" id="prev" aria-label="השקף הקודם">→ הקודם</button>
+    <span class="ttl-now" id="ttlNow"></span>
+    <div class="prog" aria-hidden="true"><i id="progBar"></i></div>
+    <span class="count ltr" id="count">1 / 14</span>
+    <button class="nb" id="menuBtn" aria-haspopup="dialog">כל השקפים</button>
+    <a class="nb" href="Electra-FM-LinkedIn-2027.pdf" download style="text-decoration:none">הורדה כ-PDF</a>
+    <button class="nb" id="fsBtn">מסך מלא</button>
+    <button class="nb go" id="next" aria-label="השקף הבא">הבא ←</button>
+  </div>
+</nav>
+
+<dialog class="menu" id="menu" aria-label="כל השקפים">
+  <button class="x" id="menuX">סגירה ✕</button>
+  <h4>כל השקפים</h4>
+  <ol id="menuList"></ol>
+</dialog>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const slides = $$('.slide');
+  const N = slides.length;
+  const flowMQ = matchMedia('screen and (max-width:860px),screen and (max-aspect-ratio:4/5)');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const pad = n => String(n).padStart(2, '0');
+
+  // per-slide chrome: logo + footer (kept on print clones)
+  slides.forEach((s, i) => {
+    const img = document.createElement('img');
+    img.className = 'brand'; img.src = 'assets/logo-white.png'; img.alt = 'LeadBound';
+    s.prepend(img);
+    const f = document.createElement('div');
+    f.className = 'sfoot';
+    f.innerHTML = '<span>Electra FM · אסטרטגיית לינקדאין · דצמבר 2026</span><span class="mono ltr">' + pad(i + 1) + ' / ' + pad(N) + '</span>';
+    s.append(f);
+  });
+
+  /* ---------- deck navigation ---------- */
+  let cur = 0;
+  const count = $('#count'), bar = $('#progBar'), ttlNow = $('#ttlNow');
+  function paint() {
+    const flow = flowMQ.matches;
+    slides.forEach((s, i) => {
+      s.classList.toggle('on', i === cur);
+      if (flow) s.removeAttribute('inert'); else s.toggleAttribute('inert', i !== cur);
+    });
+    count.textContent = (cur + 1) + ' / ' + N;
+    bar.style.width = ((cur + 1) / N * 100) + '%';
+    ttlNow.textContent = slides[cur].dataset.title || '';
+    $('#prev').disabled = cur === 0;
+    $('#next').disabled = cur === N - 1;
+    $$('#menuList button').forEach((b, i) => b.setAttribute('aria-current', i === cur ? 'true' : 'false'));
+  }
+  function go(i) {
+    i = Math.max(0, Math.min(N - 1, i));
+    if (i === cur && slides[i].classList.contains('on')) return;
+    cur = i; paint();
+    history.replaceState(null, '', '#' + (cur + 1));
+    if (flowMQ.matches) slides[cur].scrollIntoView({behavior: reduce ? 'auto' : 'smooth'});
+    stopJourney();
+  }
+  const next = () => go(cur + 1), prev = () => go(cur - 1);
+  $('#next').addEventListener('click', next);
+  $('#prev').addEventListener('click', prev);
+  $$('[data-goto]').forEach(b => b.addEventListener('click', () => go(+b.dataset.goto - 1)));
+
+  document.addEventListener('keydown', e => {
+    if (flowMQ.matches || e.metaKey || e.ctrlKey || e.altKey) return;
+    if ($('#menu').open) return;
+    const inTabs = e.target.closest && e.target.closest('[role="tablist"]');
+    const k = e.key;
+    if ((k === 'ArrowLeft' || k === 'ArrowRight') && inTabs) return;
+    if (['ArrowLeft', 'PageDown', 'ArrowDown', ' ', 'Enter'].includes(k)) {
+      if ((k === ' ' || k === 'Enter') && e.target.closest && e.target.closest('button,a')) return;
+      e.preventDefault(); next();
+    } else if (['ArrowRight', 'PageUp', 'ArrowUp', 'Backspace'].includes(k)) {
+      e.preventDefault(); prev();
+    } else if (k === 'Home') { e.preventDefault(); go(0); }
+    else if (k === 'End') { e.preventDefault(); go(N - 1); }
+    else if (k === 'f' || k === 'F') toggleFs();
+  });
+
+  let tx = null, ty = null;
+  $('#deck').addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, {passive: true});
+  $('#deck').addEventListener('touchend', e => {
+    if (tx === null || flowMQ.matches) return;
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.4) { dx < 0 ? next() : prev(); }
+    tx = ty = null;
+  }, {passive: true});
+
+  function toggleFs() {
+    if (!document.fullscreenElement) document.documentElement.requestFullscreen?.().catch(() => {});
+    else document.exitFullscreen?.();
+  }
+  $('#fsBtn').addEventListener('click', toggleFs);
+  document.addEventListener('fullscreenchange', () => { $('#fsBtn').textContent = document.fullscreenElement ? 'יציאה ממסך מלא' : 'מסך מלא'; });
+
+  // menu
+  const menu = $('#menu'), ml = $('#menuList');
+  slides.forEach((s, i) => {
+    const li = document.createElement('li');
+    li.innerHTML = '<button><span>' + pad(i + 1) + '</span>' + (s.dataset.title || '') + '</button>';
+    li.firstChild.addEventListener('click', () => { menu.close(); go(i); });
+    ml.append(li);
+  });
+  $('#menuBtn').addEventListener('click', () => menu.showModal());
+  $('#menuX').addEventListener('click', () => menu.close());
+  menu.addEventListener('click', e => { if (e.target === menu) menu.close(); });
+
+  // flow mode: keep the counter honest while scrolling
+  const io = new IntersectionObserver(es => {
+    if (!flowMQ.matches) return;
+    es.forEach(en => { if (en.isIntersecting) { cur = slides.indexOf(en.target); history.replaceState(null, '', '#' + (cur + 1)); } });
+  }, {rootMargin: '-45% 0px -50% 0px'});
+  slides.forEach(s => io.observe(s));
+  flowMQ.addEventListener('change', paint);
+
+  /* ---------- generic tabs ---------- */
+  function activateTab(list, tab, focus) {
+    const tabs = $$('[role="tab"]', list);
+    tabs.forEach(t => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      const p = document.getElementById(t.getAttribute('aria-controls'));
+      if (p) p.hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  $$('[role="tablist"]').forEach(list => {
+    const tabs = $$('[role="tab"]', list);
+    tabs.forEach((t, i) => {
+      t.addEventListener('click', () => activateTab(list, t));
+      t.addEventListener('keydown', e => {
+        let j = null;
+        if (e.key === 'ArrowLeft') j = (i + 1) % tabs.length;      // RTL: left is forward
+        if (e.key === 'ArrowRight') j = (i - 1 + tabs.length) % tabs.length;
+        if (e.key === 'Home') j = 0;
+        if (e.key === 'End') j = tabs.length - 1;
+        if (j !== null) { e.preventDefault(); e.stopPropagation(); activateTab(list, tabs[j], true); }
+      });
+    });
+  });
+
+  /* ---------- journey ---------- */
+  const jsteps = $$('#jsteps .jstep'), scenes = $$('.scene');
+  let jcur = 0, jtimer = null;
+  function setStep(i) {
+    jcur = i;
+    jsteps.forEach((b, k) => { b.toggleAttribute('aria-current', false); if (k === i) b.setAttribute('aria-current', 'step'); b.classList.toggle('done', k < i); });
+    scenes.forEach((s, k) => s.classList.toggle('on', k === i));
+  }
+  jsteps.forEach((b, i) => b.addEventListener('click', () => { stopJourney(); setStep(i); }));
+  $('#jnext').addEventListener('click', () => { stopJourney(); setStep((jcur + 1) % jsteps.length); });
+  function stopJourney() { if (jtimer) { clearInterval(jtimer); jtimer = null; $('#jplay').lastChild.textContent = 'להריץ את כל המסלול'; } }
+  $('#jplay').addEventListener('click', () => {
+    if (jtimer) { stopJourney(); return; }
+    setStep(0);
+    $('#jplay').lastChild.textContent = 'עצירה';
+    jtimer = setInterval(() => { if (jcur >= jsteps.length - 1) { stopJourney(); return; } setStep(jcur + 1); }, 1700);
+  });
+  setStep(0);
+
+  /* ---------- optimization hotspots ---------- */
+  function setO(o) {
+    $$('#s6 [data-o]').forEach(el => el.setAttribute('aria-pressed', el.dataset.o === o ? 'true' : 'false'));
+  }
+  $$('#s6 [data-o]').forEach(el => el.addEventListener('click', () => setO(el.dataset.o)));
+  setO('2');
+
+  /* ---------- packages + price ---------- */
+  const PKG = {
+    spot: {name: 'זרקור', n: 1, label: 'פרופיל אחד', who: 'המנכ״ל'},
+    duo: {name: 'צמד', n: 2, label: 'שני פרופילים', who: 'המנכ״ל וסמנכ״ל התפעול'},
+    front: {name: 'חזית', n: 4, label: 'ארבעה פרופילים', who: 'המנכ״ל ושלושה מנהלים'}
+  };
+  const st = {pkg: 'front', content: false, page: false, m: 0, d: 0};
+  const fmt = v => '₪' + Math.round(v).toLocaleString('en-US');
+  const profWord = n => n === 1 ? 'פרופיל אחד' : n === 2 ? 'שני פרופילים' : n + ' פרופילים';
+  function calc() {
+    const p = PKG[st.pkg];
+    const rows = [['האפליקציה של LeadBound', 1000], [profWord(p.n) + ' × ₪1,500', p.n * 1500]];
+    if (st.content) rows.push(['תוכן ל' + (p.n === 1 ? 'פרופיל אחד' : profWord(p.n)) + ' × ₪1,000', p.n * 1000]);
+    if (st.page) rows.push(['עמוד החברה', 1500]);
+    const sub = rows.reduce((a, r) => a + r[1], 0), disc = sub * st.d / 100;
+    return {p, rows, sub, disc, total: sub - disc};
+  }
+  let shown = 7000, anim = 0;
+  function tween(to) {
+    const el = $('#total');
+    cancelAnimationFrame(anim);
+    if (reduce) { shown = to; el.textContent = fmt(to); return; }
+    const from = shown, t0 = performance.now();
+    const step = t => { const k = Math.min(1, (t - t0) / 380), e = 1 - Math.pow(1 - k, 3); shown = from + (to - from) * e; el.textContent = fmt(shown); if (k < 1) anim = requestAnimationFrame(step); };
+    anim = requestAnimationFrame(step);
+  }
+  function summary(c) {
+    const m = {0: 'בלי התחייבות', 3: '3 חודשים (5%)', 6: 'חצי שנה (10%)', 12: 'שנה (15%)'}[st.m];
+    return 'הבחירה שלנו מהמצגת של LeadBound:\n' +
+      'חבילה: ' + c.p.name + ' (' + c.p.label + ')\n' +
+      'תוכן לכל הפרופילים: ' + (st.content ? 'כן' : 'לא') + '\n' +
+      'עמוד החברה: ' + (st.page ? 'כן' : 'לא') + '\n' +
+      'התחייבות: ' + m + '\n' +
+      'סה״כ לחודש, לפני מע״מ: ' + fmt(c.total);
+  }
+  function render() {
+    const c = calc();
+    $$('.pkc').forEach(b => b.setAttribute('aria-pressed', b.dataset.pkg === st.pkg ? 'true' : 'false'));
+    $$('#pkgSeg button').forEach(b => b.setAttribute('aria-pressed', b.dataset.pkg === st.pkg ? 'true' : 'false'));
+    $('#tgContent').setAttribute('aria-pressed', st.content ? 'true' : 'false');
+    $('#tgPage').setAttribute('aria-pressed', st.page ? 'true' : 'false');
+    $$('#commit button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.m === st.m ? 'true' : 'false'));
+    $('#billTitle').textContent = c.p.name + ' · ' + c.p.label + ' (' + c.p.who + ')';
+    let h = c.rows.map(r => '<tr><td>' + r[0] + '</td><td class="v num"><bdi dir="ltr">' + fmt(r[1]) + '</bdi></td></tr>').join('');
+    if (st.d) h += '<tr class="disc"><td>הנחת התחייבות, ' + st.d + '%</td><td class="v num"><bdi dir="ltr">−' + fmt(c.disc) + '</bdi></td></tr>';
+    $('#lines').innerHTML = h;
+    tween(c.total);
+    $('#ext').textContent = 'משולם ישירות ללינקדאין: Sales Navigator, 119.99 דולר לחודש לרישיון, לפחות אחד' + (st.page ? '. Premium לעמוד החברה, כ-99 דולר לחודש.' : '.');
+    $('#mail').href = 'mailto:noam@the-leadbound.com?subject=' + encodeURIComponent('Electra FM · הבחירה שלנו: ' + c.p.name) + '&body=' + encodeURIComponent(summary(c));
+    // profiles slide: which packages include each profile
+    $$('#s7 .panel').forEach(p => {
+      const inc = p.dataset.pk.split(' ');
+      $$('.chip', p).forEach(ch => { ch.classList.toggle('in', inc.includes(ch.dataset.c)); ch.classList.toggle('sel', ch.dataset.c === st.pkg && inc.includes(ch.dataset.c)); });
+      const out = !inc.includes(st.pkg);
+      p.classList.toggle('out', out);
+      $('.out-note', p).textContent = out ? 'הפרופיל הזה לא בחבילת ' + PKG[st.pkg].name + '. הוא נכנס ב' + inc.map(k => PKG[k].name).join(' ובחבילת ') + '.' : '';
+    });
+  }
+  $$('.pkc').forEach(b => b.addEventListener('click', () => { st.pkg = b.dataset.pkg; render(); }));
+  $$('#pkgSeg button').forEach(b => b.addEventListener('click', () => { st.pkg = b.dataset.pkg; render(); }));
+  $('#tgContent').addEventListener('click', () => { st.content = !st.content; render(); });
+  $('#tgPage').addEventListener('click', () => { st.page = !st.page; render(); });
+  $$('#commit button').forEach(b => b.addEventListener('click', () => { st.m = +b.dataset.m; st.d = +b.dataset.d; render(); }));
+  $('#copy').addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText(summary(calc())); $('#copied').textContent = 'הועתק. אפשר להדביק במייל או בוואטסאפ לנעם.'; }
+    catch (e) { $('#copied').textContent = 'ההעתקה לא עבדה כאן. אפשר לכתוב לנעם: noam@the-leadbound.com'; }
+  });
+  render();
+
+  /* ---------- print / PDF: one page per tab ---------- */
+  let printed = false;
+  function prepPrint() {
+    if (printed) return; printed = true;
+    stopJourney(); setStep(3); setO('2');
+    $$('.slide[data-expand="tabs"]').forEach(sl => {
+      const n = $$('[role="tab"]', sl).length;
+      let after = sl;
+      for (let i = 1; i < n; i++) {
+        const c = sl.cloneNode(true);
+        c.classList.add('print-clone');
+        $$('[id]', c).forEach(el => el.removeAttribute('id'));
+        const tabs = $$('[role="tab"]', c), panels = $$('[role="tabpanel"]', c);
+        tabs.forEach((t, k) => t.setAttribute('aria-selected', k === i ? 'true' : 'false'));
+        panels.forEach((p, k) => p.hidden = k !== i);
+        after.after(c); after = c;
+      }
+      const tabs = $$('[role="tab"]', sl), panels = $$('[role="tabpanel"]', sl);
+      tabs.forEach((t, k) => t.setAttribute('aria-selected', k === 0 ? 'true' : 'false'));
+      panels.forEach((p, k) => p.hidden = k !== 0);
+    });
+  }
+  function unprint() { if (!printed) return; $$('.print-clone').forEach(c => c.remove()); printed = false; }
+  window.addEventListener('beforeprint', prepPrint);
+  window.addEventListener('afterprint', unprint);
+  window.__prepPrint = prepPrint;
+
+  // start
+  const h = parseInt(location.hash.slice(1), 10);
+  cur = (h >= 1 && h <= N) ? h - 1 : 0;
+  paint();
+  if (flowMQ.matches && cur > 0) slides[cur].scrollIntoView();
+})();
+</script>
+</body>
+</html>
